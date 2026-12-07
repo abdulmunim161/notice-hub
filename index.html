@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Notice Board</title>
+<style>
+:root{--bg:#f4f7fb;--card:#fff;--text:#1b2733;--muted:#667;--line:#e3e8ee;--accent:#2f7bbf;--link:#0b5cad;--new:#e8412f}
+@media (prefers-color-scheme:dark){:root{--bg:#10151b;--card:#18202a;--text:#e6ecf2;--muted:#9aa7b4;--line:#2a3542;--accent:#4a9be0;--link:#7db8f0;--new:#ff6b57}}
+*{box-sizing:border-box}
+body{font-family:"Nirmala UI","Kalpurush",system-ui,Arial,sans-serif;margin:0;padding:16px;background:var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:0 auto}
+h1{margin:0 0 4px;font-size:22px}
+.sub{color:var(--muted);font-size:13px;margin-bottom:12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+input[type=search]{flex:1 1 220px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--text);font:inherit}
+button.chip{padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--text);font:inherit;cursor:pointer}
+button.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.warn{background:#fff3cd;color:#664d03;border:1px solid #ffe69c;border-radius:8px;padding:8px 12px;margin-bottom:8px;font-size:13px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px}
+.item a.t{color:var(--link);text-decoration:none;font-weight:600}
+.item a.t:hover{text-decoration:underline}
+.meta{font-size:12px;color:var(--muted);margin-top:6px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.tag{background:var(--accent);color:#fff;border-radius:4px;padding:1px 7px;font-size:11px}
+.new{background:var(--new);color:#fff;border-radius:4px;padding:1px 6px;font-size:11px;margin-right:6px}
+.pdf{color:var(--link);text-decoration:none}
+.empty{color:var(--muted);text-align:center;padding:30px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>My Notice Board</h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div id="warns"></div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search title, issue no., branch…">
+    <span id="chips"></span>
+  </div>
+  <div id="list"></div>
+</div>
+<script>
+var DATA = null, active = "all", query = "";
+var SHORT = {shed:"SHED", dshe:"DSHE", rajboard:"Rajshahi Board"};
+
+function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
+function safeUrl(u){ return /^https?:\/\//i.test(u) ? u : "#"; }
+
+function render(){
+  var q = query.trim().toLowerCase();
+  var rows = DATA.notices.filter(function(n){
+    if (active !== "all" && n.source !== active) return false;
+    if (!q) return true;
+    return (n.title + " " + n.issue + " " + n.branch).toLowerCase().indexOf(q) >= 0;
+  });
+  var dayAgo = Date.now() - 24*3600*1000;
+  var html = rows.map(function(n){
+    var isNew = n.first_seen && new Date(n.first_seen).getTime() > dayAgo;
+    var files = (n.files || []).map(function(f, i){
+      return '<a class="pdf" target="_blank" rel="noopener" href="' + esc(safeUrl(f)) + '">PDF' + ((n.files.length > 1) ? " " + (i+1) : "") + '</a>'; }).join("");
+    return '<div class="item">' + (isNew ? '<span class="new">NEW</span>' : '') +
+      '<a class="t" target="_blank" rel="noopener" href="' + esc(safeUrl(n.url)) + '">' + esc(n.title) + '</a>' +
+      '<div class="meta"><span class="tag">' + esc(SHORT[n.source] || n.source) + '</span>' +
+      '<span>' + esc(n.date) + '</span>' +
+      (n.issue ? '<span>Issue: ' + esc(n.issue) + '</span>' : '') +
+      (n.branch ? '<span>' + esc(n.branch) + '</span>' : '') + files + '</div></div>';
+  }).join("");
+  document.getElementById("list").innerHTML = html || '<div class="empty">No notices match.</div>';
+}
+
+function buildChips(){
+  var ids = ["all"].concat(Object.keys(DATA.sources));
+  document.getElementById("chips").innerHTML = ids.map(function(id){
+    return '<button class="chip' + (id === active ? ' on' : '') + '" data-id="' + esc(id) + '">' +
+      esc(id === "all" ? "All" : (SHORT[id] || id)) + '</button>'; }).join(" ");
+  Array.prototype.forEach.call(document.querySelectorAll(".chip"), function(b){
+    b.onclick = function(){ active = b.getAttribute("data-id"); buildChips(); render(); };
+  });
+}
+
+fetch("data/notices.json?t=" + Date.now()).then(function(r){
+  if (!r.ok) throw new Error("HTTP " + r.status);
+  return r.json();
+}).then(function(d){
+  DATA = d;
+  document.getElementById("sub").textContent = d.updated
+    ? "Last collected: " + new Date(d.updated).toLocaleString() + " · " + d.notices.length + " notices stored"
+    : "No data collected yet. Run the 'Collect notices' workflow once.";
+  document.getElementById("warns").innerHTML = Object.keys(d.sources).filter(function(k){ return !d.sources[k].ok; })
+    .map(function(k){ var s = d.sources[k];
+      return '<div class="warn"><b>' + esc(SHORT[k] || k) + '</b> could not be read on the last run' +
+        (s.last_ok ? ' (last success ' + esc(new Date(s.last_ok).toLocaleString()) + ')' : '') +
+        ': ' + esc(s.error) + '</div>'; }).join("");
+  buildChips(); render();
+  document.getElementById("q").oninput = function(e){ query = e.target.value; render(); };
+}).catch(function(e){
+  document.getElementById("sub").textContent = "Could not load data/notices.json (" + e.message + "). Open this page from its GitHub Pages address, not as a local file.";
+});
+</script>
+</body>
+</html>
