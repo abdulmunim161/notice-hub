@@ -1,0 +1,23 @@
+name: Collect notices
+on:
+  schedule:
+    - cron: "17 * * * *"      # every hour (GitHub may delay it a few minutes)
+  workflow_dispatch:           # lets you run it by hand
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python scrape.py
+      - name: Save changes
+        run: |
+          git config user.name "notice-bot"
+          git config user.email "notice-bot@users.noreply.github.com"
+          git add data/notices.json
+          git diff --staged --quiet || (git commit -m "Update notices" && git push)
