@@ -1,1 +1,395 @@
-{"updated":"","sources":{},"notices":[]}
+{
+ "updated": "2026-12-07T18:23:05Z",
+ "sources": {
+  "shed": {
+   "name": "Secondary & Higher Education Division (SHED)",
+   "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
+   "ok": true,
+   "last_ok": "2026-12-07T18:23:05Z",
+   "error": "",
+   "rows": 10
+  },
+  "dshe": {
+   "name": "DSHE (Directorate)",
+   "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
+   "ok": true,
+   "last_ok": "2026-12-07T18:23:05Z",
+   "error": "",
+   "rows": 10
+  },
+  "rajboard": {
+   "name": "Rajshahi Education Board",
+   "page": "https://rajshahieducationboard.gov.bd/pages/notices",
+   "ok": true,
+   "last_ok": "2026-12-07T18:23:05Z",
+   "error": "",
+   "rows": 10
+  }
+ },
+ "notices": [
+  {
+   "source": "shed",
+   "title": "জনাব মোহাম্মদ আহসানুল হক (২৫১২৭১৩৬০০৬), প্রভাষক- ভূগোল, মানিকগঞ্জ সরকারি মহিলা কলেজ, মানিকগঞ্জ এর পূর্বতন চাকরির ধারাবাহিকতার রক্ষা",
+   "issue": "৬৪৮",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-মোহাম্মদ-আহসানুল-হক-২৫১২৭১৩৬০০৬-প্রভাষক-ভূগোল-মানিকগঞ্জ-সরকারি-মহিলা-কলেজ-মানিকগঞ্জ-এর-পূর্বতন-চাকরির-ধারাবাহিকতার-রক্ষা-dpzyvz-6b16938d9b12454ee2ca6643",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/33878771-b0f6-46ae-8ca7-b25ecea092a3.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "Prodip Kumar Sarker (12489), Passport No: E00179727, Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Carmichael College, Rangpur has been granted ExBangladesh leave",
+   "issue": "১৪৪৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/prodip-kumar-sarker-12489-passport-no-e00179727-professor-physics-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-carmichael-college-rangpur-has-been-granted-exbangladesh-leave-a4c8kg-6b1692ba4b853171aa54c30e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cb7b98c0-4da4-4c04-acd6-bd8a776b7e16.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "Misbah Uddin Ahmod (14946), Passport No: E00017709, Professor (History), Ananda Mohan College, Mymensingh has been granted Ex-Bangladesh leave",
+   "issue": "১৪৪৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/misbah-uddin-ahmod-14946-passport-no-e00017709-professor-history-ananda-mohan-college-mymensingh-has-been-granted-ex-bangladesh-leave-fe3fo7-6b16925e3d4bbba323eea40d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/49a158a1-5f22-4980-b1b7-4977a1e11ad1.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "Pralay Das (14296), Passport No: E00205483, Associate Professor (Philosophy), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Uttara Government College, Dhaka has been granted Ex-Bangladesh leave",
+   "issue": "১৪৪৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/pralay-das-14296-passport-no-e00205483-associate-professor-philosophy-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-uttara-government-college-dhaka-has-been-granted-ex-bangladesh-leave-88tvad-6b1692071dbfa3711b8d8f87",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/70e541e7-a03d-45e1-b733-a448f076ab47.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "Professor Dr. Kakoli Mukhopadhaye (1545), Passport No: E00206280,Principal, Government Shaheed Suhrawardy College, Dhaka has been granted earned leave on half average pay (Ex-Bangladesh leave)",
+   "issue": "১৪৪৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/professor-dr-kakoli-mukhopadhaye-1545-passport-no-e00206280principal-government-shaheed-suhrawardy-college-dhaka-has-been-granted-earned-leave-on-half-average-pay-ex-bangladesh-leave-ej6dwi-6b1691b01344d916c90616d4",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/89997213-b022-45f6-a858-6c8c421f309c.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "Dr. Mohammad Ejajul Karim (14945), Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education (DSHE) Bangladesh, Dhaka; Insitu: Government Shaheed Suhrawardy College, Dhaka (ExBangladesh leave)",
+   "issue": "১৪৪৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/dr-mohammad-ejajul-karim-14945-associate-professor-physics-osd-at-the-directorate-of-secondary-and-higher-education-dshe-bangladesh-dhaka-insitu-government-shaheed-suhrawardy-college-dhaka-exbangladesh-leave-8afz3j-6b16914f6e285cfb90b38c31",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f3c4971d-bb6f-4bbe-961a-c0f4b6b71441.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "নামের পূর্বে ড.(ডক্টর) ডিগ্রি ব্যবহারের অনুমতি প্রদান সংক্রান্ত",
+   "issue": "১৪৪৬",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/নামের-পূর্বে-ডডক্টর-ডিগ্রি-ব্যবহারের-অনুমতি-প্রদান-সংক্রান্ত-nsrhcr-6b1690e6ec52c173d0d12ff4",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/000c227e-684f-4a4d-ab5f-7db46f98e3a2.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "বহি: বাংলাদেশ ছুটি মঞ্জুর।",
+   "issue": "১৪২২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বহি-বাংলাদেশ-ছুটি-মঞ্জুর-izxtne-6b16642348165b9764d225e9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/9107e1e9-3711-4006-a9e4-54a32c2c9a4f.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "৪৪, বিসিএস পরীক্ষা ২০২১ এর ১ জন প্রার্থীকে নিয়োগ প্রদান",
+   "issue": "৪২৪",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-07",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/৪৪-বিসিএস-পরীক্ষা-২০২১-এর-১-জন-প্রার্থীকে-নিয়োগ-প্রদান-h0m5t4-6b163f931516c579cfca6fe2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/13d84388-947c-4979-9b2b-3b5c3743691a.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (৪৩৪, ১৫৩৮, ১৫৭০)",
+   "issue": "৪৩৪, ১৫৩৮, ১৫৭০",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-৪৩৪-86h973-6b16952b9d4612de64d51f03",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5a06bca2-d8c7-426f-8be6-f27adc19ccb6.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/69cf0b70-9cd5-438e-a18a-21fee2d133f5.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/f80a1444-018c-48ee-b374-802c9b501071.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর (২৪৫০,২৪৭৪,২৪৭৩,২৪৭২)",
+   "issue": "২৪৫০,২৪৭৪,২৪৭৩,২৪৭২",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-২৪৫০২৪৭৪২৪৭৩২৪৭২-4umxk9-6b168f0f4b853171aa54c067",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c76ad6d4-0284-49cf-ab17-3c37fcbf1891.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৬৩১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-yosfxq-6b168bdeba9964213101f53f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1ac03983-124c-4086-8b0d-71d076321f0e.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট নবায়ন করার জন্য বিভাগীয় অনাপত্তি প্রদান (১৩৯২)",
+   "issue": "১৩৯২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-নবায়ন-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-১৩৯২-xmuzjw-6b16881f0b0f6c4c6a4e530c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/14bc7f55-7f57-4337-adbc-dbc529a1c21f.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর (১৬৪২)",
+   "issue": "১৬৪২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-১৬৪২-kyffwg-6b1685399d4612de64d5140b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/f34eef1b-3bac-404f-b31d-e0e24e7c9c89.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (১৫৬৯, ১৬৪৩)",
+   "issue": "১৫৬৯, ১৬৪৩",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-১৬৪৩-rtjrlk-6b16823e0b0f6c4c6a4e4c8b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bdac9537-972d-4b64-8c4e-fdb2232f15b3.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0d4f8582-2785-4af9-99fe-b4c9a91bc028.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশছুটি মঞ্জুর (২২৯৯,২৪৬৩,২৪৬৪,২৪৬৫,২৪৬৬,২৪৬৭,২৪৬৮)",
+   "issue": "২২৯৯,২৪৬৩,২৪৬৪,২৪৬৫,২৪৬৬,২৪৬৭,২৪৬৮",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশছুটি-মঞ্জুর-২২৯৯২৪৬৩২৪৬৪২৪৬৫২৪৬৬২৪৬৭২৪৬৮-8te192-6b166b91ec52c173d0d10404",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/cfc18cea-16b3-4f3f-b913-c3bb0b98aed0.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অগ্রিম বর্ধিত বেতন মঞ্জুর (২৪৭১,২৪৭০)",
+   "issue": "২৪৭১,২৪৭০",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অগ্রিম-বর্ধিত-বেতন-মঞ্জুর-২৪৭১২৪৭০-b8ojyd-6b166a1a9d4612de64d4fb9b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/3b9a9c32-6994-4bc5-b108-b85e1b022a74.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার অনাপত্তি পত্র (২৪৫৪)",
+   "issue": "২৪৫৪",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-অনাপত্তি-পত্র-২৪৫৪-55ga39-6b1669c80b26df948cf57030",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/93091d5c-a229-479d-9cc9-63a2578ebc4b.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান (২৪৬৯)",
+   "issue": "২৪৬৯",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-07",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-২৪৬৯-52yr9a-6b1669709d4612de64d4fa74",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c931b804-e093-43b6-ab1a-7da2d7c669a4.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব নিরুপম চৌধুরী অধ্যাপক (ইংরেজি), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা; ইনসিটু: মুরারিচাঁদ কলেজ, সিলেট এর গবেষণা কোর্সে ভর্তির অনুমত প্রদান",
+   "issue": "১৪৪১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-06",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-নিরুপম-চৌধুরী-অধ্যাপক-ইংরেজি-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-ইনসিটু-মুরারিচাঁদ-কলেজ-সিলেট-এর-গবেষণা-কোর্সে-ভর্তির-অনুমত-প্রদান-gefnp8-6b16532cba9964213101be77",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/c079c761-aee9-4309-9f46-435669061f24.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৬ সালের জুনিয়র বৃত্তি পরীক্ষার প্রবেশপত্র ডাউনলোড সংক্রান্ত বিজ্ঞপ্তি",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৬-সালের-জুনিয়র-বৃত্তি-পরীক্ষার-প্রবেশপত্র-ডাউনলোড-সংক্রান্ত-বিজ্ঞপ্তি-nj83ma-6b111fcd1516c579cfc9986b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/2efbb125-b185-41c6-b7f1-4b2d1908c15c.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৬-২৭ অর্থবছরে ধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরের রাজস্ব খাতভুক্ত বিভিন্ন শ্রেণির মেধা ও সাধারণ বৃত্তিপ্রাপ্ত শিক্ষার্থীদের সকল তথ্যাদি MIS Software-এ এন্ট্রি এবং এন্ট্রিকৃত তথ্য সংশোধনের সময়সীমা বর্ধিতকরণ।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-02",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৬-২৭-অর্থবছরে-ধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তরের-রাজস্ব-খাতভুক্ত-বিভিন্ন-শ্রেণির-মেধা-ও-সাধারণ-বৃত্তিপ্রাপ্ত-শিক্ষার্থীদের-সকল-তথ্যাদি-mis-software-এ-এন্ট্রি-এবং-এন্ট্রিকৃত-তথ্য-সংশোধনের-সময়সীমা-বর্ধিতকরণ-u72z02-6b10247f9a2bfbb899a7cc29",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/30f0dcc0-97af-40e1-a87a-382ce7b9317f.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি (সাপ্লিমেন্টারি) ২০২৬ পরীক্ষার ব্যবহারিক পরীক্ষায় প্রাপ্তনম্বর ১০এর নীচে এবং অনুপস্থিত সকল শিক্ষার্থীদের তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-02",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-সাপ্লিমেন্টারি-২০২৬-পরীক্ষার-ব্যবহারিক-পরীক্ষায়-প্রাপ্তনম্বর-১০এর-নীচে-এবং-অনুপস্থিত-সকল-শিক্ষার্থীদের-তালিকা-s2gcm2-6b1016519a2bfbb899a7c969",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/e3a93ba7-082a-45bd-a8f9-8fc665a581eb.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি(সাপ্লিমেন্টারি) ২০২৬ পরীক্ষার উত্তরপত্র বিতরণের সময়সূচি-সংশোধিত",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-01",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসিসাপ্লিমেন্টারি-২০২৬-পরীক্ষার-উত্তরপত্র-বিতরণের-সময়সূচি-সংশোধিত-ewmofz-6b0ed897ab933af2b0e9888e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/83643dac-e7ed-4f49-bec0-2d79c530cf6a.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি (সাপ্লিমেন্টারি) পরীক্ষা ২০২৬ গ্রহণ ও উত্তরপত্র হাতে হাতে বোর্ডে জমা প্রসঙ্গে",
+   "issue": "",
+   "branch": "",
+   "date": "2026-11-30",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-সাপ্লিমেন্টারি-পরীক্ষা-২০২৬-গ্রহণ-ও-উত্তরপত্র-হাতে-হাতে-বোর্ডে-জমা-প্রসঙ্গে-3tstc6-6b0d4fa116ca1df4d9eddd0e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/10/ae8fdb76-de62-41cb-8f36-57c525a61452.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৫-২০২৬ শিক্ষাবর্ষ এবং ২০২৭ সালের পরীক্ষার্থীদের ৯ম শ্রেণীর নিবন্ধন কার্ড মুদ্রণ, সংশোধন ও ৯ম শ্রেণীতে বাদপড়া শিক্ষার্থীদের নিবন্ধন করণ প্রসঙ্গে।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-11-10",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৫-২০২৬-শিক্ষাবর্ষ-এবং-২০২৭-সালের-পরীক্ষার্থীদের-৯ম-শ্রেণীর-নিবন্ধন-কার্ড-মুদ্রণ-সংশোধন-ও-৯ম-শ্রেণীতে-বাদপড়া-শিক্ষার্থীদের-নিবন্ধন-করণ-প্রসঙ্গে-ijevg5-6af31b7888a6e7617afdc128",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/10/4a29592b-b1e6-4607-bb6e-28096dcffa24.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "বিভিন্ন শ্রেণিতে বৃত্তিপ্রাপ্ত শিক্ষার্থী এবং মাদ্রাসা শিক্ষা বোর্ড হতে বৃত্তিপ্রাপ্ত হয়ে সাধারণ শিক্ষায় অধ্যনরত নিয়মিত শিক্ষার্থীদের বৃত্তির তথ্য MIS Software-এ এন্ট্রিকরণ।",
+   "issue": "",
+   "branch": "",
+   "date": "2024-10-17",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/বিভিন্ন-শ্রেণিতে-বৃত্তিপ্রাপ্ত-শিক্ষার্থী-এবং-মাদ্রাসা-শিক্ষা-bea10a-6919996a81fc96cef9e63153",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2024/12/0e8bcf4e7c994186a1553c5319e9cc76.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি ২০২২ ব্যবহারিক পরীক্ষা গ্রহণের নিমিত্ত পরীক্ষক নিয়োগ প্রসঙ্গে-সংশোধিত-4 ও 5",
+   "issue": "",
+   "branch": "",
+   "date": "2022-12-15",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-২০২২-ব্যবহারিক-পরীক্ষা-গ্রহণের-নিমিত্ত-পরীক্ষক-নিয়োগ-4a3f0d-6919984381fc96cef9e5d7f9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2024/12/5f363624e074458fb89764ddf8e47267.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2024/12/95be724af9764ff1b3cd2444e8998137.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি 2019 পরীক্ষার ফলাফল পুন:নিরীক্ষণের বিজ্ঞপ্তি",
+   "issue": "",
+   "branch": "",
+   "date": "2019-07-17",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-2019-পরীক্ষার-ফলাফল-পুন-নিরীক্ষণের-বিজ্ঞপ্তি-4e1068-6919972081fc96cef9e58d67",
+   "files": [
+    "https://rajshahieducationboard.portal.gov.bd/sites/default/files/files/rajshahieducationboard.portal.gov.bd/notices/e03796da_8af2_482c_b9a2_53f3f154c13a/HSC_2019_Rescrutiny_Notice.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এস.এস.সি ২০১৭ বাংলা ১ম পত্র পরীক্ষকগণের তালিকা (বিতরণ তারিখ ১৩/০২/২০১৭)",
+   "issue": "",
+   "branch": "",
+   "date": "2017-02-11",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এস-এস-সি-২০১৭-বাংলা-১ম-পত্র-পরীক্ষকগণের-তালিকা-বিতরণ-তারিখ-১৩-০২-f3c2a7-691997be81fc96cef9e5a555",
+   "files": [
+    "https://rajshahieducationboard.portal.gov.bd/sites/default/files/files/rajshahieducationboard.portal.gov.bd/notices/bf70b25b_fb6e_49b0_a859_2c658ee7fcfa/RAJ_WEB_101.pdf"
+   ],
+   "first_seen": "2026-12-07T18:23:05Z"
+  }
+ ]
+}
