@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T18:23:05Z",
+ "updated": "2026-12-08T06:27:33Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-07T18:23:05Z",
+   "last_ok": "2026-12-08T06:27:33Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-07T18:23:05Z",
+   "last_ok": "2026-12-08T06:27:33Z",
    "error": "",
    "rows": 10
   },
@@ -21,12 +21,73 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-07T18:23:05Z",
+   "last_ok": "2026-12-08T06:27:33Z",
    "error": "",
    "rows": 10
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট নবায়ন করার জন্য বিভাগীয় অনাপত্তি প্রদান (১৫৮০)",
+   "issue": "১৫৮০",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-নবায়ন-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-১৫৮০-hld64s-6b179fd4ff11db09a3a932de",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/481a0f4f-c47d-4d2d-b4b2-b7c86e1387eb.pdf"
+   ],
+   "first_seen": "2026-12-08T06:27:33Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য অনাপত্তি প্রদান (২৩৬০)",
+   "issue": "২৩৬০",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-অনাপত্তি-প্রদান-২৩৬০-d0do5m-6b179dee6af7fd979b0d69b8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5037600d-210d-4fca-aacd-0415191c49ee.pdf"
+   ],
+   "first_seen": "2026-12-08T06:27:33Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান (১৬২১, ১৬২২)",
+   "issue": "১৬২১, ১৬২২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-১৬২১-১৬২২-i6ftv0-6b179066b891b6feb3b58ace",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/04b9d58c-6e56-4881-b93e-d95ea7647cdb.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/895e9812-9dd2-4cab-950b-b8b5f6df0274.pdf"
+   ],
+   "first_seen": "2026-12-08T06:27:33Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য অনাপত্তি প্রদান (৪০৯)",
+   "issue": "৪০৯",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-অনাপত্তি-প্রদান-৪০৯-i8ykd0-6b1787f5b0b60bee873d09d2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/10bbfeab-4a28-4523-81bf-a46bec01cb35.pdf"
+   ],
+   "first_seen": "2026-12-08T06:27:33Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট নবায়নের অনাপত্তি প্রদান (৪২৫)",
+   "issue": "৪২৫",
+   "branch": "সরকাডির কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-নবায়নের-অনাপত্তি-প্রদান-৪২৫-bhelmf-6b1782cec1372e38daaf6344",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/37d60a65-e846-4d1f-abe5-25d93f906208.pdf"
+   ],
+   "first_seen": "2026-12-08T06:27:33Z"
+  },
   {
    "source": "shed",
    "title": "জনাব মোহাম্মদ আহসানুল হক (২৫১২৭১৩৬০০৬), প্রভাষক- ভূগোল, মানিকগঞ্জ সরকারি মহিলা কলেজ, মানিকগঞ্জ এর পূর্বতন চাকরির ধারাবাহিকতার রক্ষা",
