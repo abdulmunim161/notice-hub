@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T06:27:33Z",
+ "updated": "2026-12-08T19:33:15Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-08T06:27:33Z",
+   "last_ok": "2026-12-08T19:33:15Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-08T06:27:33Z",
+   "last_ok": "2026-12-08T19:33:15Z",
    "error": "",
    "rows": 10
   },
@@ -21,12 +21,157 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-08T06:27:33Z",
+   "last_ok": "2026-12-08T19:33:15Z",
    "error": "",
    "rows": 10
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাকে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
+   "issue": "৪৮৯",
+   "branch": "সরকারি কলেজ-২ শাখা",
+   "date": "2026-12-08",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-নিম্নবর্ণিত-কর্মকর্তাকে-পুনরাদেশ-না-দেয়া-পর্যন্ত-নিজ-বেতন-ও-বেতনক্রমে-নামের-পাশে-বর্ণিত-পদ-ও-কর্মস্থলে-বদলিপদায়ন-করা-হলো-05bztv-6b182e81497854987946fef6",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f8c11b9f-b910-4167-967b-15ed5bdb6e9a.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাগণ-কে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে তাদের নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
+   "issue": "৪৩০",
+   "branch": "সরকারি কলেজ-১ শাখা",
+   "date": "2026-12-08",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-নিম্নবর্ণিত-কর্মকর্তাগণ-কে-পুনরাদেশ-না-দেয়া-পর্যন্ত-নিজ-বেতন-ও-বেতনক্রমে-তাদের-নামের-পাশে-বর্ণিত-পদ-ও-কর্মস্থলে-বদলিপদায়ন-করা-হলো-1jslb8-6b182e331d8d7152c0c324ff",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/980f0614-d629-4be2-94e4-2f3b51e01ed1.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব নাছরিন সুলতানা (১৮০১৬), সহকারী অধ্যাপক (ইসলামী শিক্ষা), সরকারি তিতুমীর কলেজ, ঢাকা এর অধ্যয়নের অনুমতি প্রদান",
+   "issue": "১৪৫১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-08",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-নাছরিন-সুলতানা-১৮০১৬-সহকারী-অধ্যাপক-ইসলামী-শিক্ষা-সরকারি-তিতুমীর-কলেজ-ঢাকা-এর-অধ্যয়নের-অনুমতি-প্রদান-49v0sx-6b17dfd84d23e11647827e13",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cf6fd82d-c9ff-44d4-8d98-8b81e331aea7.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "shed",
+   "title": "Sifat-E-Bashar Sumi (18377), Passport No: E00211585, Associate Professor (Zoology), Ananda Mohan College, Mymensingh has been granted Ex-Bangladesh leave",
+   "issue": "১৪৫০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-08",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/sifat-e-bashar-sumi-18377-passport-no-e00211585-associate-professor-zoology-ananda-mohan-college-mymensingh-has-been-granted-ex-bangladesh-leave-kr5l16-6b17db1b065238ae91bd3632",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/34efbac7-938f-4d15-a18d-e46937ac0a8c.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "এসিআর সপ্তাহ-২০২৬ উদযাপন উপলক্ষ্যে অনলাইন আলোচনা সভার জুম আইডি ও পাসওয়ার্ড প্রসঙ্গে",
+   "issue": "২৪৪৯",
+   "branch": "কলেজ-১",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/এসিআর-সপ্তাহ-২০২৬-উদযাপন-উপলক্ষ্যে-অনলাইন-আলোচনা-সভার-জুম-আইডি-ও-পাসওয়ার্ড-প্রসঙ্গে-ogybk0-6b1817c6b20e7cac5877a32f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2ecd2a0d-56bf-4fd1-93d5-30d6573d1442.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার অনাপত্তি প্রদান (২৪৭৬, ২৪৭৭)",
+   "issue": "২৪৭৬, ২৪৭৭",
+   "branch": "সরকারি কলেজ - ২",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-অনাপত্তি-প্রদান-২৪৭৬-২৪৭৭-pc4ekd-6b17f4a0df5e0e397a5428a8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a5e2ba87-d90f-41bf-8b6c-9216f2421de6.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8f423d48-d086-489b-bfaf-f74e795315f8.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৩৪৮)",
+   "issue": "২৩৪৮",
+   "branch": "সরকারি কলেজ - ২",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৩৪৮-pas3dm-6b17f556b20e7cac58779889",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/64985832-afc5-4af6-99cc-94d93e0fde47.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "কারণ দর্শানো নোটিশ (২৪৩০/১৭)",
+   "issue": "২৪৩০/১৭",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/কারণ-দর্শানো-নোটিশ-২৪৩০১৭-v4ajfs-6b17e999497854987946ef05",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/9e0c678a-a213-4c32-b3bc-ad24f9f7981b.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (৩৮৯)",
+   "issue": "৩৮৯",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-৩৮৯-pyyw0c-6b17c8f81d8d7152c0c2f5b4",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2425e9a1-54ff-4243-b58c-3b2f29cae97b.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৬৪৬",
+   "branch": "সরকারি কলেজ শাখ-১",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-vt63ph-6b17c41c497854987946d3c3",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7aac2b7c-8725-4aaf-9f89-333a6e6f416e.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৬০১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-y35aog-6b17c3c1065238ae91bd1973",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/10ea46bb-cd42-4f62-8534-52f1bb6e4cd1.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান",
+   "issue": "১৬৪৭",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-08",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-w4szf7-6b17aaed6af7fd979b0d7a44",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4225fe60-7389-471a-a8c2-f7c5388640c8.pdf"
+   ],
+   "first_seen": "2026-12-08T19:33:15Z"
+  },
   {
    "source": "dshe",
    "title": "আন্তর্জাতিক পাসপোর্ট নবায়ন করার জন্য বিভাগীয় অনাপত্তি প্রদান (১৫৮০)",
