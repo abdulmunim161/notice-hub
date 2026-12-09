@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T04:48:44Z",
+ "updated": "2026-12-09T18:59:42Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-09T04:48:44Z",
+   "last_ok": "2026-12-09T18:59:42Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-09T04:48:44Z",
+   "last_ok": "2026-12-09T18:59:42Z",
    "error": "",
    "rows": 10
   },
@@ -21,12 +21,216 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-09T04:48:44Z",
+   "last_ok": "2026-12-09T18:59:42Z",
    "error": "",
    "rows": 10
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাগণ-কে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে তাদের নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
+   "issue": "৪৩১",
+   "branch": "সরকারি কলেজ-১ শাখা",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-নিম্নবর্ণিত-কর্মকর্তাগণ-কে-পুনরাদেশ-না-দেয়া-পর্যন্ত-নিজ-বেতন-ও-বেতনক্রমে-তাদের-নামের-পাশে-বর্ণিত-পদ-ও-কর্মস্থলে-বদলিপদায়ন-করা-হলো-eelkxh-6b19837c065238ae91bdbc78",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/8caef10b-e926-4419-8062-3468ffb3ab75.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৪৩১",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-fwu3pw-6b193120666cd0f595b8fa06",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/d435a70e-b400-4745-ac2a-bd7ed06b6fff.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব দিল আফরোজ বিনতে আছির (১৪৬৩৩), সহযোগী অধ্যাপক (সমাজবিজ্ঞান), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, কে গবেষণা কোর্সে অধ্যয়নের অনুমিত প্রদান",
+   "issue": "১৪৫২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-দিল-আফরোজ-বিনতে-আছির-১৪৬৩৩-সহযোগী-অধ্যাপক-সমাজবিজ্ঞান-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-কে-গবেষণা-কোর্সে-অধ্যয়নের-অনুমিত-প্রদান-d9nttr-6b19264fa7efad13ef9c397c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/a7a419fc-3ee3-4243-8c7f-3ece5ea84303.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "Dr. Subash Chandra Deb (14579), Passport No: E00206898, Associate Professor (Botany), Brindaban Government College, Habiganj has been granted Ex-Bangladesh leave",
+   "issue": "১৪৫৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/dr-subash-chandra-deb-14579-passport-no-e00206898-associate-professor-botany-brindaban-government-college-habiganj-has-been-granted-ex-bangladesh-leave-pfe0id-6b192411ff11db09a3a9d3f5",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2c2c26b6-5295-45a3-8f4e-6159ee90afa0.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাকে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে তার নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
+   "issue": "৪৯১",
+   "branch": "সরকারি কলেজ-২ শাখা",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-নিম্নবর্ণিত-কর্মকর্তাকে-পুনরাদেশ-না-দেয়া-পর্যন্ত-নিজ-বেতন-ও-বেতনক্রমে-তার-নামের-পাশে-বর্ণিত-পদ-ও-কর্মস্থলে-বদলিপদায়ন-করা-হলো-m36ri1-6b1909c185fd12ded0a915dc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/baed7d54-5fb2-482f-843b-12fbfe4509da.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৪৯০",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-odsdoo-6b1901abb20e7cac5877e214",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cd87e9e7-aba7-4ed2-b054-e8760fa999f4.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৪৮০",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-retfla-6b1944bab64a00990676b2fc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0486d7b0-7d5a-49a1-a1b9-a0356bbc8da0.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "২৪৪২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-6l6typ-6b19432ec6f97bd91a98aa5a",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2e3da32f-7d4d-446b-bc61-831c658a1b98.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৪৪২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-isc07w-6b193f2088dac9ad30fbdbb5",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2600e8cf-bff6-4426-a49a-662e7f6c20d2.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৪৮০, ২৪৮১, ২৪৮২)",
+   "issue": "২৪৮০, ২৪৮১, ২৪৮২",
+   "branch": "সরকারি কলেজ - ২",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৪৮০-২৪৮১-২৪৮২-2321py-6b19365c0d92f3ac5dcb1217",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6a05f091-1b90-44cc-a213-d0a7bf17c68c.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অগ্রিম বর্ধিত বেতন মঞ্জুর",
+   "issue": "২৪৫১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অগ্রিম-বর্ধিত-বেতন-মঞ্জুর-0s554k-6b19138585fd12ded0a91bab",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a7fb8e1c-576c-4c9c-b735-bb4bc413e54f.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "দোকান উচ্ছেদ",
+   "issue": "২৪৫২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/দোকান-উচ্ছেদ-iurbwo-6b191310b64a00990676950a",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7d425b3a-6e3c-4c71-8d95-7c160a6099c7.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৪৫০",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-2n7h9b-6b18fadbb20e7cac5877dc6c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/fb098f76-060e-4701-8484-1f6c8b21b7ec.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "জমি অধিগ্রহণ সংক্রান্ত",
+   "issue": "১৭০৩",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/জমি-অধিগ্রহণ-সংক্রান্ত-o3el3f-6b18e83fb64a0099067672bb",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/47fac082-c608-4d45-bb7a-a1d1cab86521.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৪৭৫",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-x13pfw-6b18e7e067a327d8a2a86074",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/25683581-7f58-432e-8022-997d315087cd.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৪৭৫",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-09",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-hwhklu-6b18e177c955c0f3195efbbb",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/89d90bc5-bfcd-4ebc-9674-f37f9276c2cd.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৪২৫",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-08",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-cev0nx-6b18e68e666cd0f595b8b3f1",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/c06127c2-a758-4f23-af97-3a48846d6108.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
   {
    "source": "shed",
    "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাকে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
@@ -596,6 +800,42 @@
     "https://rajshahieducationboard.portal.gov.bd/sites/default/files/files/rajshahieducationboard.portal.gov.bd/notices/bf70b25b_fb6e_49b0_a859_2c658ee7fcfa/RAJ_WEB_101.pdf"
    ],
    "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "পরীক্ষার্থীর উপস্থিতি সংক্রান্ত অন-লাইন নির্দেশনা",
+   "issue": "",
+   "branch": "",
+   "date": "2017-02-01",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/পরীক্ষার্থীর-উপস্থিতি-সংক্রান্ত-অন-লাইন-নির্দেশনা-4a7949-6919994881fc96cef9e62777",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2024/12/e0e64dd2ce7849bb9036d59a16ffed4d.pdf"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "জেএসসি ২০১৬ পরীক্ষার প্রধান পরীক্ষক/পরীক্ষক (গার্হস্থ্য বিজ্ঞান-১৫১) বিতরণ ২৬/১১/২০১৬",
+   "issue": "",
+   "branch": "",
+   "date": "2016-11-23",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/জেএসসি-২০১৬-পরীক্ষার-প্রধান-পরীক্ষক-পরীক্ষক-গার্হস্থ্য-বিজ্ঞান-04a329-6919980d81fc96cef9e5c4c1",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2024/12/5da46f5416c94e10bea3525725802b4f.doc"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "জেএসসি ২০১৬ পরীক্ষার প্রধান পরীক্ষক/পরীক্ষক (কৃষিশিক্ষা-১৩৪) বিতরণ ২৬/১১/২০১৬",
+   "issue": "",
+   "branch": "",
+   "date": "2016-11-23",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/জেএসসি-২০১৬-পরীক্ষার-প্রধান-পরীক্ষক-পরীক্ষক-কৃষিশিক্ষা-১৩৪-বিতরণ-f862b5-691996f081fc96cef9e576a0",
+   "files": [
+    "https://rajshahieducationboard.portal.gov.bd/sites/default/files/files/rajshahieducationboard.portal.gov.bd/notices/51bac0fc_6e15_4d74_99d6_6a763e92c69e/RAJ_WEB_134.doc"
+   ],
+   "first_seen": "2026-12-09T18:59:42Z"
   }
  ]
 }
