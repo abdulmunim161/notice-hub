@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T19:33:15Z",
+ "updated": "2026-12-09T04:48:44Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-08T19:33:15Z",
+   "last_ok": "2026-12-09T04:48:44Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-08T19:33:15Z",
+   "last_ok": "2026-12-09T04:48:44Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-08T19:33:15Z",
+   "last_ok": "2026-12-09T04:48:44Z",
    "error": "",
    "rows": 10
   }
