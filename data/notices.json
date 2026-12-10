@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T18:59:42Z",
+ "updated": "2026-12-10T08:19:28Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-09T18:59:42Z",
+   "last_ok": "2026-12-10T08:19:28Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-09T18:59:42Z",
+   "last_ok": "2026-12-10T08:19:28Z",
    "error": "",
    "rows": 10
   },
@@ -21,12 +21,141 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-09T18:59:42Z",
+   "last_ok": "2026-12-10T08:19:28Z",
    "error": "",
    "rows": 10
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৫০৯)",
+   "issue": "২৫০৯",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৫০৯-lsg4n4-6b1a5258e79943b17e85f30b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/927afc2a-6bb6-46e3-b6a2-6ba514e92ad6.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (১৬৪৪, ১৬৪৫, ১৬৪৮, ১৬৪৯, ১৬৫০, ১৬৭৪)",
+   "issue": "১৬৪৪, ১৬৪৫, ১৬৪৮, ১৬৪৯, ১৬৫০, ১৬৭৪",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-১৬৪৪-১৬৪৫-১৬৪৮-১৬৪৯-১৬৫০-১৬৭৪-v8rn28-6b1a502ce79943b17e85f1ee",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ee66149b-9bf1-4a3d-9506-979329d51858.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/24eda137-2142-4dea-84e3-44dff5fb6de6.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/95b7780c-9154-469d-8b22-b40f687003a1.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ab14cc61-4ba4-4f70-a007-c37b77068e48.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7db74a8a-7676-4133-b495-e41b2eff28f7.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/9e6166e9-0303-4384-94e5-8d374f7052b0.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (১৬২৩, ১৬৫৩, ১৫৮৪, ১৫৮৭, ১৫৮৮)",
+   "issue": "১৬২৩, ১৬৫৩, ১৫৮৪, ১৫৮৭, ১৫৮৮",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-১৬২৩-১৬৫৩-১৫৮৪-১৫৮৭-১৫৮৮-3ifahc-6b1a4d1e684a5b166fcc43ae",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7b430e93-d452-4586-8ea3-86885193fb26.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c25c03fd-51ab-4c26-a4aa-83e7651ff4c4.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4b13defc-e5aa-4788-b885-c5d2ac274ae1.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/eff81ea8-6162-4439-b825-8bbdfb2a7204.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7f145fa8-1153-41c5-815f-4ca33d05d5c5.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৬৭১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-rdoqxb-6b1a4c24909f91c6d5d4485f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0a7bf23e-6818-4b53-bab5-936a5c19356a.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর (১৬২৭)",
+   "issue": "১৬২৭",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-১৬২৭-jisqa0-6b1a49a9e4dbc25b457c9a4e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/3def3869-2727-4bd4-b9c5-581e8fde2044.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান (২৫০৩,২৫০৪)",
+   "issue": "২৫০৩,২৫০৪",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-২৫০৩২৫০৪-n7hhk9-6b1a3ce17df37620f9660648",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b482c035-ba26-49d8-b9aa-79b66a6224db.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অগ্রিম বর্ধিত বেতন মঞ্জুর (২৫০৫,২৫০৬,২৫০৭,২৫০৮)",
+   "issue": "২৫০৫,২৫০৬,২৫০৭,২৫০৮",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অগ্রিম-বর্ধিত-বেতন-মঞ্জুর-২৫০৫২৫০৬২৫০৭২৫০৮-lb9fk8-6b1a3ca79feedde8e9082077",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6f9e6de9-49ce-4711-95bf-5d7bdee8bd08.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য NOC (২৪৮৩,২৪৮৬,২৪৯৪,২৪৯৫)",
+   "issue": "২৪৮৩,২৪৮৬,২৪৯৪,২৪৯৫",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-noc-২৪৮৩২৪৮৬২৪৯৪২৪৯৫-647pa8-6b1a3c5904d63c4e7a930efc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/916babc0-3581-46dd-b34d-8359810fb58e.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৪৯৭,২৪৯৮,২৪৯৯,২৫০০,২৫০১,২৫০২)",
+   "issue": "২৪৯৭,২৪৯৮,২৪৯৯,২৫০০,২৫০১,২৫০২",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৪৯৭২৪৯৮২৪৯৯২৫০০২৫০১২৫০২-lvx1v7-6b1a3bede4dbc25b457c8c65",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b1ca6c1a-1b23-4a57-8582-919c443b1918.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৪৫৫",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-gnowqx-6b1a3a77e4dbc25b457c8aac",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5800ea53-be73-4d45-95be-c2a82facd462.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
+  },
   {
    "source": "shed",
    "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তাগণ-কে পুনরাদেশ না দেয়া পর্যন্ত নিজ বেতন ও বেতনক্রমে তাদের নামের পাশে বর্ণিত পদ ও কর্মস্থলে বদলি/পদায়ন করা হলো",
@@ -218,6 +347,18 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/89d90bc5-bfcd-4ebc-9674-f37f9276c2cd.pdf"
    ],
    "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি. সি. এস (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাগণের পূর্বতন চাকরির ধারাবাহিকতা রক্ষা",
+   "issue": "৬৪৫",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-08",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বি-সি-এস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাগণের-পূর্বতন-চাকরির-ধারাবাহিকতা-রক্ষা-69rmwd-6b1a50ef5af8ee3a477fdbdc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/00cc3bb1-75a3-4343-b582-617517ded79e.pdf"
+   ],
+   "first_seen": "2026-12-10T08:19:28Z"
   },
   {
    "source": "shed",
