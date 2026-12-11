@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T08:19:28Z",
+ "updated": "2026-12-11T02:39:40Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-10T08:19:28Z",
+   "last_ok": "2026-12-11T02:39:40Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-10T08:19:28Z",
+   "last_ok": "2026-12-11T02:39:40Z",
    "error": "",
    "rows": 10
   },
@@ -21,12 +21,157 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-10T08:19:28Z",
+   "last_ok": "2026-12-11T02:39:40Z",
    "error": "",
    "rows": 10
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Md. Harun Or Rashid (18403), Passport No: A17636106, Associate Professor (English), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Syed Hatem Ali College, Barishal has been granted Ex-Bangladesh leave",
+   "issue": "১৪৬২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-harun-or-rashid-18403-passport-no-a17636106-associate-professor-english-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-government-syed-hatem-ali-college-barishal-has-been-granted-ex-bangladesh-leave-kvftax-6b1a6a13e4dbc25b457cb204",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/4e3e57aa-2ff9-4588-81f1-51f265de5445.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Professor Mohammed Redwanur Rahman (9565), Passport No: E00011592, Vice-Principal, Gouripur Government College, Mymensingh has been granted earned leave on full average pay (Ex-Bangladesh leave)",
+   "issue": "১৪৫৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/professor-mohammed-redwanur-rahman-9565-passport-no-e00011592-vice-principal-gouripur-government-college-mymensingh-has-been-granted-earned-leave-on-full-average-pay-ex-bangladesh-leave-1e7w7w-6b1a69adffa6fe30abab163f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/c092c0f4-df7b-4a9f-8f33-c7ac06fa24de.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Dr. Sharmeen Jahan (18154), Passport No: E00212153, Associate Professor (Geography and Environment), Eden Mohila College, Dhaka has been granted Ex-Bangladesh leave",
+   "issue": "১৪৫৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/dr-sharmeen-jahan-18154-passport-no-e00212153-associate-professor-geography-and-environment-eden-mohila-college-dhaka-has-been-granted-ex-bangladesh-leave-rva1kj-6b1a6959684a5b166fcc5958",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/99bc7c48-8ba6-43cc-a946-68e90868f441.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Dr. Nikhil Chandra Saha (12807), Passport No: E00230632, Professor (Management), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Savar Government College, Savar, Dhaka has been granted Ex-Bangladesh leave",
+   "issue": "১৪৬০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/dr-nikhil-chandra-saha-12807-passport-no-e00230632-professor-management-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-savar-government-college-savar-dhaka-has-been-granted-ex-bangladesh-leave-a65uus-6b1a68e799db6bc66d6c3cab",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/48dcdb81-8b09-4c6e-8db6-428bf4c030d6.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Muhammad Sakhawat Hossain (13269), Professor (Philosophy),OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Narsingdi Government Mohila College, Narsingdi granted Ex-Bangladesh leave",
+   "issue": "১৪৬১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/muhammad-sakhawat-hossain-13269-professor-philosophyosd-at-the-directorate-of-secondary-and-higher-education-dshe-dhaka-insitu-narsingdi-government-mohila-college-narsingdi-granted-ex-bangladesh-leave-43dvhn-6b1a6884684a5b166fcc584b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/81c5aabe-40ba-436b-9218-413fe41dcbcf.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৪৩৬",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-4ptks9-6b1a675a04d63c4e7a93361d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/9c150e73-866e-4992-9906-11577f2783ab.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "dshe",
+   "title": "ছুটি বাতিলের আবেদন না মঞ্জুর করা প্রসঙ্গে (২৪৭১)",
+   "issue": "২৪৭১",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/ছুটি-বাতিলের-আবেদন-না-মঞ্জুর-করা-প্রসঙ্গে-২৪৭১-secdsd-6b1a88739feedde8e90863c3",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/66c484d4-e7cb-4c5d-bc36-e05a29ab481e.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৫০০",
+   "branch": "",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-64fi11-6b1a83727df37620f9663dbe",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/cb681be7-0557-44f7-b5dc-6c0d91304439.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অতিরিক্ত ভোগকৃত বহিঃবাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে (১৬৪০)",
+   "issue": "১৬৪০",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অতিরিক্ত-ভোগকৃত-বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-১৬৪০-x0qlob-6b1a6d837f9c52912dd83827",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2285719b-7c30-495c-a7ae-43d919587f7a.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৫১০",
+   "branch": "সরকারি কলেজ শাখা-2",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-eij8v0-6b1a677bb155d4e9f4344e01",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/409069db-ab1d-482e-bdb0-be3434028408.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৪৭৮",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-qoyiea-6b1a6703a2afcdae2698aaa9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b065d8f2-ec91-43c0-81df-6131e8f57e75.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (১৫৭২, ১৬২৯)",
+   "issue": "১৫৭২, ১৬২৯",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-10",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-১৫৭২-১৬২৯-3l5y4p-6b1a644a0b9d2e553db32e50",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8ef24796-7a04-43d3-ab41-5dbcafd668a5.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b4f77fa1-a77b-481c-b4ae-10f011fe6d2d.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
   {
    "source": "dshe",
    "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৫০৯)",
@@ -155,6 +300,54 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5800ea53-be73-4d45-95be-c2a82facd462.pdf"
    ],
    "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব শাহীন কাজী (১৬১৩৪১৩৩০৬০), সহকারী অধ্যাপক (বাংলা), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা বিভাগ এর শিক্ষাছুটি মঞ্জুর(সংশোধিত)",
+   "issue": "১৩৮২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-শাহীন-কাজী-১৬১৩৪১৩৩০৬০-সহকারী-অধ্যাপক-বাংলা-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-বিভাগ-এর-শিক্ষাছুটি-মঞ্জুরসংশোধিত-aue4vr-6b1a6cc17df37620f9662c44",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/5b7e3914-2b49-49b2-b182-13e860a70833.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Md. Mijanur Rahman Khan (12697), Professor (Accounting), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Brojomohun College, Barishal granted Ex-Bangladesh leave (Replaced)",
+   "issue": "১৩৯৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-mijanur-rahman-khan-12697-professor-accounting-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-government-brojomohun-college-barishal-granted-ex-bangladesh-leave-replaced-zznptk-6b1a6b930b9d2e553db333dc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/44e8b86b-e99c-4a60-854a-f0d16cf3f6b9.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Kamruzzaman Ahmed (15210), Passport No: E00161482, Associate Professor (History), Government Saadat College, Karatia, Tangail has been granted earned leave on half average pay (Ex-Bangladesh leave)",
+   "issue": "১৪৫৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/kamruzzaman-ahmed-15210-passport-no-e00161482-associate-professor-history-government-saadat-college-karatia-tangail-has-been-granted-earned-leave-on-half-average-pay-ex-bangladesh-leave-kfub5b-6b1a6b23e79943b17e860d66",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/0022125a-71bf-443f-a873-af3e5424366e.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
+  },
+  {
+   "source": "shed",
+   "title": "Nilima Sultana (12450), Passport No: E00228609, Professor (Sociology), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Mohammadpur Government College, Dhaka has been granted Ex-Bangladesh leave",
+   "issue": "১৪৫৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-09",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/nilima-sultana-12450-passport-no-e00228609-professor-sociology-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-mohammadpur-government-college-dhaka-has-been-granted-ex-bangladesh-leave-259p7j-6b1a6aca47c098f7e1407fba",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/db444dbe-fb6c-4eec-9b93-cd50e05b6c32.pdf"
+   ],
+   "first_seen": "2026-12-11T02:39:40Z"
   },
   {
    "source": "shed",
