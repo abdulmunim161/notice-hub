@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T03:16:42Z",
+ "updated": "2026-12-13T17:47:47Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-13T03:16:42Z",
+   "last_ok": "2026-12-13T17:47:47Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-13T03:16:42Z",
+   "last_ok": "2026-12-13T17:47:47Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-13T03:16:42Z",
+   "last_ok": "2026-12-13T17:47:47Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,249 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-13T03:16:42Z",
+   "last_ok": "2026-12-13T17:47:47Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "৪৬তম বি.সি.এস. পরীক্ষা, ২০২৩ এর সাধারণ শিক্ষা ক্যাডারের প্রবেশ পদে নিয়োগ প্রদান",
+   "issue": "৪৩৫",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/৪৬তম-বিসিএস-পরীক্ষা-২০২৩-এর-সাধারণ-শিক্ষা-ক্যাডারের-প্রবেশ-পদে-নিয়োগ-প্রদান-8auw7e-6b1e620be4dbc25b457d46b0",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/09a8d993-c4c7-4ad7-8d3d-891a3acedf3a.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর",
+   "issue": "১৭০১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-cb0xao-6b1e7d699feedde8e908e5a5",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c3cbcfad-9f86-4127-a8dd-62f207e68821.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান প্রসঙ্গে (১৫৬৫, ১৬৭৭)",
+   "issue": "১৫৬৫, ১৬৭৭",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-প্রসঙ্গে-১৫৬৫-dd3pxw-6b1e7a52909f91c6d5d4e622",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c8c3aa54-a92f-495a-92a6-7a8f42683041.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/07ece15f-613c-4539-9d7d-9c96d86b4438.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর",
+   "issue": "১৭০৪",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-hkqvp3-6b1e713d0b9d2e553db3eb67",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c96237be-fd3a-47fb-8ff4-38c8ec45d7e4.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (৪৩৮, ৪৪২, ৪৫১, ৪৫৫)",
+   "issue": "৪৩৮, ৪৪২, ৪৫১, ৪৫৫",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-৪৩৮-৪৪২-৪৪৫-৪৫১-৪৫৫-qu19bm-6b1e70365af8ee3a47808709",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/998d94d7-1487-4bf6-8304-f072260174b0.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/eff22af2-dafa-4985-aa6e-5898e7481380.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6fda66fb-f63b-4524-8ed9-b2f76d1f5dab.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/40b19fff-c1c8-4136-bfb0-17ec1280ea7c.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৫২১-২৫৩৪,২৫৩৮,২১৪৮,১৬৯৭)",
+   "issue": "২৫২১-২৫৩৪,২৫৩৮,২১৪৮,১৬৯৭",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৫২১-২৫৩৪২৫৩৮২১৪৮১৬৯৭-0msb5g-6b1e689cbdbc4998c46f0e73",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e688939b-41b2-4eb1-a3c5-74f3d3df4326.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (২৫১১,২৫১৪,২৫১৭)",
+   "issue": "২৫১১,২৫১৪,২৫১৭",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-২৫১১২৫১৪২৫১৭-b71ry6-6b1e6947380522b4fe8ed6d7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/810bc3fa-a9b1-4496-8418-e838006f9044.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অগ্রিম বর্ধিত বেতন মঞ্জুর (২৫৩৫)",
+   "issue": "২৫৩৫",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অগ্রিম-বর্ধিত-বেতন-মঞ্জুর-২৫৩৫-qyzcia-6b1e69a304d63c4e7a93d042",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/9203cb44-0c0a-4f40-8974-cfd6aaac6ab8.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর (২৫৩৬)",
+   "issue": "২৫৩৬",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-২৫৩৬-924mrf-6b1e69efe79943b17e869b45",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b2908a81-fb1a-4ad8-b906-ae143452dea8.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান",
+   "issue": "১৭০২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-d2yqyj-6b1e5a31e79943b17e868635",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b6e19d37-5b80-44a1-a025-087e13cfb19f.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (৪৪৫, ১৬৭৬)",
+   "issue": "৪৪৫, ১৬৭৬",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-13",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-৪৪৫-c7dkv4-6b1e42eb3cf85e6f3a3f33c2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/cdc07d5c-44ee-47a4-808f-c75fa2814ee1.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2c533ac4-a804-4de4-b7dd-15536aee6157.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "শহীদ বুদ্ধিজীবী দিবস-২০২৬ ও মহান বিজয় দিবস-২০২৬ যথাযোগ্য মর্যাদায় উদ্‌যাপন উপলক্ষে জাতীয় বিশ্ববিদ্যালয়ের কর্মসূচি সংক্রান্ত অফিস আদেশ।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_7697_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের মাস্টার্স শেষপর্বের ইনকোর্স পরীক্ষা ও ক্লাসে উপস্থিতির নম্বর অনলাইনে এন্ট্রি দেওয়ার সময় পুনরায় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_1122_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের মাস্টার্স অব এপ্লাইড ক্রিমিনোলজি এন্ড পুলিশ ম্যানেজমেন্ট (এমএসিপিএম) ১ম সেমিস্টার পরীক্ষার অনলাইনে ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17451_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ২য় বর্ষ ব্যবহারিক পরীক্ষা গ্রহণ, নম্বরপত্র প্রস্তুত ও প্রেরণ এবং অন্তঃপরীক্ষক ও বহিঃপরীক্ষকগণের বিল অনলাইনে এন্ট্রি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_10479_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "পরীক্ষার জন্য গ্রহণকৃত ট্রাংক ফেরত প্রদান প্রসঙ্গে।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_2838_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষায় অসদুপায় অবলম্বনকারী পরীক্ষার্থীদের বিরুদ্ধে শাস্তিমূলক ব্যবস্থা গ্রহণ সংক্রান্ত পরীক্ষা শৃঙ্খলা কমিটির কার্যবিবরণী।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6179_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের বি.এসসি (অনার্স) ইন অ্যারোনটিক্যাল এন্ড এভিয়েশন সায়েন্স চতুর্থ বর্ষ ১ম সেমিস্টার, তৃতীয় বর্ষ ১ম সেমিস্টার এবং দ্বিতীয় বর্ষ ১ম সেমিস্টারের ব্যবহারিক ও মৌখিক পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17448_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের বি.এসসি (অনার্স) ইন অ্যারোনটিক্যাল এন্ড এভিয়েশন সায়েন্স চতুর্থ বর্ষ ১ম সেমিস্টার, তৃতীয় বর্ষ ১ম সেমিস্টার এবং দ্বিতীয় বর্ষ ১ম সেমিস্টারের ব্যবহারিক ও মৌখিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/center_17448_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩-২০২৪ শিক্ষাবর্ষের বাংলা বিষয়ের এমএএস গবেষণাকোর্সের ৩য় সেমিস্টার পরীক্ষার ফরম পূরণের সময় বৃদ্ধি ও পরীক্ষার ফি জমা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_683_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
+  {
+   "source": "nu",
+   "title": "শহীদ বুদ্ধিজীবী দিবস ও মহান বিজয় দিবস উপলক্ষে ১৪ ও ১৬ ডিসেম্বর ২০২৬ তারিখে জাতীয় বিশ্ববিদ্যালয়ের সকল অফিস বন্ধ থাকা সংক্রান্ত অফিস আদেশ।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-13",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_7750_pub_date_13122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T17:47:47Z"
+  },
   {
    "source": "nu",
    "title": "২০২৫ সালের অনার্স চতুর্থ বর্ষ পরীক্ষার সময়সূচি।",
@@ -54,6 +291,18 @@
    "url": "https://www.nu.ac.bd/uploads/notices/notice_17444_pub_date_11122026.PDF",
    "files": [],
    "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিএইচডি ডিগ্রি সনদের যথার্থতা যাচাই",
+   "issue": "১৪৬৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-10",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিএইচডি-ডিগ্রি-সনদের-যথার্থতা-যাচাই-l126fu-6b1e56c17df37620f966ab83",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/b7be3f35-8de5-4d48-9995-0e2570c82c07.pdf"
+   ],
+   "first_seen": "2026-12-13T17:47:47Z"
   },
   {
    "source": "shed",
