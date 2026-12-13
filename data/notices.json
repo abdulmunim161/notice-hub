@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T02:56:53Z",
+ "updated": "2026-12-13T03:16:42Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-13T02:56:53Z",
+   "last_ok": "2026-12-13T03:16:42Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-13T02:56:53Z",
+   "last_ok": "2026-12-13T03:16:42Z",
    "error": "",
    "rows": 10
   },
@@ -21,12 +21,40 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-13T02:56:53Z",
+   "last_ok": "2026-12-13T03:16:42Z",
    "error": "",
    "rows": 10
+  },
+  "nu": {
+   "name": "National University (NU)",
+   "page": "https://www.nu.ac.bd/recent-news-notice.php",
+   "ok": true,
+   "last_ok": "2026-12-13T03:16:42Z",
+   "error": "",
+   "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স চতুর্থ বর্ষ পরীক্ষার সময়সূচি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-11",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_5611_pub_date_11122026.PDF",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বি.এসসি (অনার্স) ইন কম্পিউটার সায়েন্স এন্ড ইঞ্জিনিয়ারিং (CSE) দ্বিতীয় বর্ষ ৪র্থ সেমিস্টার পরীক্ষার উত্তরপত্র পুনঃমূল্যায়নের জন্য আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-11",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17444_pub_date_11122026.PDF",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
   {
    "source": "shed",
    "title": "Md. Harun Or Rashid (18403), Passport No: A17636106, Associate Professor (English), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Syed Hatem Ali College, Barishal has been granted Ex-Bangladesh leave",
@@ -300,6 +328,56 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5800ea53-be73-4d45-95be-c2a82facd462.pdf"
    ],
    "first_seen": "2026-12-10T08:19:28Z"
+  },
+  {
+   "source": "nu",
+   "title": "জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত ‘আফতাবগঞ্জ সরকারি কলেজ’, দিনাজপুর-এর নাম সংশোধন করে ‘সরকারি আফতাবগঞ্জ কলেজ’ নামকরণ সংক্রান্ত প্রজ্ঞাপন।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-09",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_16561_pub_date_09122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ১ম বর্ষ পরীক্ষার প্রকাশিত ফলাফলের উত্তরপত্র পুনঃমূল্যায়নের আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-09",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6176_pub_date_09122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫-২০২৬ শিক্ষাবর্ষের স্কিল-বেইজড প্রোগ্রাম পোস্ট গ্র্যাজুয়েট ডিপ্লোমা ইন সাপ্লাই চেইন ম্যানেজমেন্ট ২য় সেমিস্টার পরীক্ষার ফলাফল ও ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-09",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_148_pub_date_09122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২২-২০২৩ শিক্ষাবর্ষের স্কুল অব হিউম্যানিটিস অ্যান্ড ল-এর ইতিহাস বিষয়ের এমফিল কোর্সওয়ার্ক পরীক্ষার ফলাফল ও ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-09",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_681_pub_date_09122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের পোস্ট গ্র্যাজুয়েট ডিপ্লোমা (পিজিডি) ইন থিয়েটার স্টাডিজ ২য় সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-09",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17433_pub_date_09122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
   },
   {
    "source": "shed",
@@ -772,6 +850,86 @@
    "first_seen": "2026-12-08T06:27:33Z"
   },
   {
+   "source": "nu",
+   "title": "এলএলবি ১ম পর্ব ২০২৫ ও ২০২৬ এবং এলএলবি শেষ পর্ব ২০২৪ সালের পরীক্ষার কেন্দ্র স্থানান্তর সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_2206_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের এম.এড ২য় সেমিস্টার ব্যবহারিক ও মৌখিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17423_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩ সালের এমবিএ ২য় সেমিস্টার ব্যবহারিক ও মৌখিক পরীক্ষার সংশোধিত কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17422_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রী (পাস) ও সার্টিফিকেট কোর্স ১ম বর্ষ পরীক্ষার ফলাফল প্রকাশের বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6175_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "জাতীয় বিশ্ববিদ্যালয়ের বিদ্যমান পাঁচটি ফ্যাকাল্টির নাম পরিবর্তন করে পাঁচটি স্বতন্ত্র একাডেমিক স্কুল গঠন, পরিচালনা ও ডিন নিয়োগ সংক্রান্ত প্রজ্ঞাপন।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_2956_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "প্রধানমন্ত্রীর শিক্ষা সহায়তা ট্রাস্টের আওতায় ২০২৬ সাল/২০২৬-২৭ অর্থবছরে উপবৃত্তির আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_578_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "জাতীয় বিশ্ববিদ্যালয়ের ‘সমাবর্তন অনুষ্ঠান-২০২৭’ উপলক্ষে গাউন ক্রয়ের জন্য ই-জিপি (e-GP) পদ্ধতিতে ই-টেন্ডার আহ্বান সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_7444_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত ‘ঝালকাঠি মহিলা কলেজ’, ঝালকাঠি-এর নাম সংশোধন সংক্রান্ত প্রজ্ঞাপন।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-07",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_16462_pub_date_07122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
    "source": "shed",
    "title": "জনাব মোহাম্মদ আহসানুল হক (২৫১২৭১৩৬০০৬), প্রভাষক- ভূগোল, মানিকগঞ্জ সরকারি মহিলা কলেজ, মানিকগঞ্জ এর পূর্বতন চাকরির ধারাবাহিকতার রক্ষা",
    "issue": "৬৪৮",
@@ -1003,6 +1161,16 @@
    "first_seen": "2026-12-07T18:23:05Z"
   },
   {
+   "source": "nu",
+   "title": "২০২২-২০২৩ শিক্ষাবর্ষের অন-ক্যাম্পাস মাস্টার্স প্রোগ্রামের গণিত বিষয়ের ১ম সেমিস্টার ব্যবহারিক পরীক্ষার সময়সূচি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-06",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_881_pub_date_06122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
    "source": "shed",
    "title": "জনাব নিরুপম চৌধুরী অধ্যাপক (ইংরেজি), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা; ইনসিটু: মুরারিচাঁদ কলেজ, সিলেট এর গবেষণা কোর্সে ভর্তির অনুমত প্রদান",
    "issue": "১৪৪১",
@@ -1015,6 +1183,136 @@
    "first_seen": "2026-12-07T18:23:05Z"
   },
   {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষের ইনকোর্স পরীক্ষার নম্বর অনলাইনে এন্ট্রির সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6170_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৬ সালের গ্রন্থাগার ও তথ্যবিজ্ঞান ডিপ্লোমা ২য় সেমিস্টার মৌখিক ও ব্যবহারিক পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17417_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের বিবিএ (প্রফেশনাল), CSE, ECE, THM, AMT, KMT, FDT, TST ও বি.এড (অনার্স) দ্বিতীয় বর্ষ ৩য় সেমিস্টার পরীক্ষার সংশোধিত কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17409_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার প্রকাশিত ফলাফলের উত্তরপত্র পুনঃমূল্যায়নের আবেদন সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6232_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৬ সালের গ্রন্থাগার ও তথ্যবিজ্ঞান ডিপ্লোমা দ্বিতীয় সেমিস্টার ব্যবহারিক পরীক্ষার সংশোধিত কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_2194_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বি.এড (অনার্স) চতুর্থ বর্ষ ৮ম সেমিস্টার মৌখিক পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17378_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বি.এড (অনার্স) চতুর্থ বর্ষ ৮ম সেমিস্টার মৌখিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17379_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের এমবিএ ইন ট্যুরিজম এন্ড হসপিটালিটি ম্যানেজমেন্ট (MBA in THM) ১ম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17382_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের গণমাধ্যম ও সাংবাদিকতায় মাস্টার্স (১ম পর্ব) পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17383_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের মাস্টার্স ইন কম্পিউটার সায়েন্স এন্ড ইঞ্জিনিয়ারিং (MCSE) ১ম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17384_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের এমবিএ (প্রফেশনাল) ১ম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17385_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের ক্রীড়া বিজ্ঞানে স্নাতকোত্তর ডিপ্লোমা (পুরাতন সিলেবাস) এবং ২০২৫ সালের ক্রীড়া বিজ্ঞানে স্নাতকোত্তর ডিপ্লোমা ২য় সেমিস্টার ব্যবহারিক ও মৌখিক পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17388_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩ সালের এমবিএ ২য় সেমিস্টার ব্যবহারিক ও মৌখিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-03",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17392_pub_date_03122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
+  },
+  {
    "source": "rajboard",
    "title": "২০২৬ সালের জুনিয়র বৃত্তি পরীক্ষার প্রবেশপত্র ডাউনলোড সংক্রান্ত বিজ্ঞপ্তি",
    "issue": "",
@@ -1025,6 +1323,16 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/2efbb125-b185-41c6-b7f1-4b2d1908c15c.pdf"
    ],
    "first_seen": "2026-12-07T18:23:05Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ১ম বর্ষ পরীক্ষার ফলাফল প্রকাশের বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-02",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6231_pub_date_02122026.PDF",
+   "files": [],
+   "first_seen": "2026-12-13T03:16:42Z"
   },
   {
    "source": "rajboard",
