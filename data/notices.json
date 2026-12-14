@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-13T17:47:47Z",
+ "updated": "2026-12-14T07:57:25Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-13T17:47:47Z",
+   "last_ok": "2026-12-14T07:57:25Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-13T17:47:47Z",
+   "last_ok": "2026-12-14T07:57:25Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-13T17:47:47Z",
+   "last_ok": "2026-12-14T07:57:25Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,122 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-13T17:47:47Z",
+   "last_ok": "2026-12-14T07:57:25Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (১৬৬০, ১৬৯৩)",
+   "issue": "১৬৬০, ১৬৯৩",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-১৬৬০-১৬৯৩-8tn6ds-6b1fa16404d63c4e7a943384",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/745f6996-f5b9-4ed5-a913-0154d3fff8e6.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a5bb9d34-c55b-4a66-96f0-d5a73e5365da.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (১৬৫৯)",
+   "issue": "১৬৫৯",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-১৬৫৯-x6y39s-6b1fa05f0b9d2e553db44906",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ee014f67-2a52-4a64-a8a7-959314f55a06.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "২য় অর্ধ-বার্ষিকী বিভাগীয় পরীক্ষা, ডিসেম্বর-২০২৬ এ অংশগ্রহণেচ্ছুক প্রার্থীদের Online-এ দাখিলকৃত আবেদনের প্রিন্টেড কপি প্রেরণ প্রসঙ্গে (১৭২৪)",
+   "issue": "১৭২৪",
+   "branch": "সরকারি কলেজ - ২",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/২য়-অর্ধ-বার্ষিকী-বিভাগীয়-পরীক্ষা-ডিসেম্বর-২০২৬-এ-অংশগ্রহণেচ্ছুক-প্রার্থীদের-এ-দাখিলকৃত-আবেদনের-প্রিন্টেড-কপি-প্রেরণ-প্রসঙ্গে-১৭২৪-dxs3zh-6b1f94740b9d2e553db43f42",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2e557481-0c0e-4ec9-88d7-38834f9da116.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (৪৪৭, ১৬৯৪)",
+   "issue": "৪৪৭, ১৬৯৪",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-৪৪৭-১৬৯৪-92ruk6-6b1f8d1cde32d1e6ffdbe586",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/da39250b-3f7f-456e-8ec7-66aa5aa6e9c0.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6ccabae6-7bde-4fdc-a078-9be10059925c.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে।",
+   "issue": "১৭০৪",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-c9nhom-6b1f8ae0a2afcdae26998015",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c9c0576a-b04d-468d-85c8-1dad7f11cdd5.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে।",
+   "issue": "১৬৯৭",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-nzdkb8-6b1f70147f9c52912dd8fe78",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0c296499-c4bb-4306-a401-6199e8089600.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য অনাপত্তিপত্র",
+   "issue": "১৫৮২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-অনাপত্তিপত্র-arzy0r-6b1f6c12e79943b17e86d3b4",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8058b4d8-c816-42b1-b9a7-bc8bf1fe0fcb.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অভোগকৃত ছুটি বাতিলকরণ প্রসঙ্গে।",
+   "issue": "১৭০৩",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অভোগকৃত-ছুটি-বাতিলকরণ-প্রসঙ্গে-6gx4iv-6b1f622a99db6bc66d6cf9df",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6267f1e7-0031-4133-9f5d-0f49fbb842fb.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিআরএল-এ গমনপ্রাপ্ত বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের শিক্ষকদের তথ্য প্রেরণ প্রসঙ্গে",
+   "issue": "৬৫১",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিআরএল-এ-গমনপ্রাপ্ত-বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-শিক্ষকদের-তথ্য-প্রেরণ-প্রসঙ্গে-u4aych-6b1f996d99db6bc66d6d3613",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/67c81912-939f-4efb-a67c-787b872a7998.pdf"
+   ],
+   "first_seen": "2026-12-14T07:57:25Z"
+  },
   {
    "source": "shed",
    "title": "৪৬তম বি.সি.এস. পরীক্ষা, ২০২৩ এর সাধারণ শিক্ষা ক্যাডারের প্রবেশ পদে নিয়োগ প্রদান",
