@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T07:57:25Z",
+ "updated": "2026-12-15T05:12:11Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-14T07:57:25Z",
+   "last_ok": "2026-12-15T05:12:11Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-14T07:57:25Z",
+   "last_ok": "2026-12-15T05:12:11Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-14T07:57:25Z",
+   "last_ok": "2026-12-15T05:12:11Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,120 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-14T07:57:25Z",
+   "last_ok": "2026-12-15T05:12:11Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "বহি: বাংলাদেশ ছুটি মঞ্জুর।",
+   "issue": "১৩২৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-15",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বহি-বাংলাদেশ-ছুটি-মঞ্জুর-uh1iiu-6b20c90be4d7c6b6ad52ffc6",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/e7f9fb9b-47b4-4708-81e0-8f1c14758834.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বাস ক্রয় সংক্রান্ত",
+   "issue": "১৭২৮",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-15",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বাস-ক্রয়-সংক্রান্ত-rzhg07-6b20c46fe09847f86b9a7760",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/83f3b781-c224-423d-83b8-b151b8c777b9.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য অনাপত্তি প্রদান (৪৫২)",
+   "issue": "৪৫২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-15",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-অনাপত্তি-প্রদান-৪৫২-0f3zm1-6b20bfc5e09847f86b9a7335",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e0d9106d-e9a5-4c51-ac04-e40d9922a64d.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২০৬৮)",
+   "issue": "২০৬৮",
+   "branch": "সরকারি কলেজ - ২",
+   "date": "2026-12-15",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২০৬৮-7defv9-6b20bded64976437f4f10c8b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/26d95691-7f1e-4f92-a898-8af434733242.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৪৯০",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-14",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-zht9kn-6b1fd417a2afcdae2699d151",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/109501f1-020e-47ff-a82e-251ad86e1a4c.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৫৩৯)",
+   "issue": "২৫৩৯",
+   "branch": "সরকারি কলেজ - ২",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৫৩৯-30jh68-6b1fcbd68be49fa7258d21f7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/58517535-9bdf-4db3-ab05-734da5c45177.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান",
+   "issue": "১৭০৯",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-akmwq6-6b1fc99c5af8ee3a478117c0",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ffb8e7be-868b-4288-9222-e115d4703c9f.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে।",
+   "issue": "১৪৭২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-ymajbp-6b1fb51bffa6fe30abac2239",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2f2014b0-7047-4657-bf51-1ba21dfe052f.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর (১৬৯২)",
+   "issue": "১৬৯২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-14",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-১৬৯২-f7hvse-6b1fa2c98be49fa7258cf5bd",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/430584cb-0f11-4b24-8193-a76dff871bd4.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
   {
    "source": "dshe",
    "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (১৬৬০, ১৬৯৩)",
@@ -50,13 +158,14 @@
   },
   {
    "source": "dshe",
-   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (১৬৫৯)",
-   "issue": "১৬৫৯",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (১৬৫৯, ১৭০০)",
+   "issue": "১৬৫৯, ১৭০০",
    "branch": "সরকারি কলেজ - ৪",
    "date": "2026-12-14",
    "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-১৬৫৯-x6y39s-6b1fa05f0b9d2e553db44906",
    "files": [
-    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ee014f67-2a52-4a64-a8a7-959314f55a06.pdf"
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ee014f67-2a52-4a64-a8a7-959314f55a06.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/d4125eea-1141-4e5a-a22f-20840d6b2bf7.pdf"
    ],
    "first_seen": "2026-12-14T07:57:25Z"
   },
@@ -132,6 +241,102 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6267f1e7-0031-4133-9f5d-0f49fbb842fb.pdf"
    ],
    "first_seen": "2026-12-14T07:57:25Z"
+  },
+  {
+   "source": "shed",
+   "title": "Nazma Purvin (13811), Original Post: Associate Professor (Mental Hygiene), OSD at the Directorate of Secondary and Higher Education, Dhaka (Ex-Bangladesh leave)",
+   "issue": "১৪৭৬",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/nazma-purvin-13811-original-post-associate-professor-mental-hygiene-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-ex-bangladesh-leave-t8xhxd-6b1fb6135af8ee3a47810420",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cee71559-0144-4b3b-9b54-33abd2eb2d20.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Md. Miaraz Hossain (13578), Passport No: E00160871, Associate Professor (Islamic Studies), Satkhira Government College, Satkhira has been granted Ex-Bangladesh leave",
+   "issue": "১৪৭৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-miaraz-hossain-13578-passport-no-e00160871-associate-professor-islamic-studies-satkhira-government-college-satkhira-has-been-granted-ex-bangladesh-leave-1caajn-6b1fb5948be49fa7258d07df",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/6fe4c5c5-e1f3-4177-ace3-d40c080d5e16.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Hasina Nargis (14107), Passport No: E00105052, Associate Professor (Management), Dhaka College, Dhaka has been granted Ex-Bangladesh leave",
+   "issue": "১৪৭৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/hasina-nargis-14107-passport-no-e00105052-associate-professor-management-dhaka-college-dhaka-has-been-granted-ex-bangladesh-leave-zq8fzq-6b1fb53f380522b4fe8f6270",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/a3518717-ce4c-4ea1-b68f-b3622c9da41b.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Ajit Kumar Biswas (17221), Passport No: E00123826, Professor (History), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Gopalganj Government College, Gopalganj has been granted Ex-Bangladesh leave",
+   "issue": "১৪৭২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/ajit-kumar-biswas-17221-passport-no-e00123826-professor-history-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-gopalganj-government-college-gopalganj-has-been-granted-ex-bangladesh-leave-swgr7d-6b1fb4ddb155d4e9f435503e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/16a98a8a-522f-4a2d-bb2f-61937aa0da61.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Sabina Tazmin Chumki (14561), Passport No: E00203140, Associate Professor (Management), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Dhaka College, Dhaka has been granted Ex-Bangladesh leave",
+   "issue": "১৪৭৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/sabina-tazmin-chumki-14561-passport-no-e00203140-associate-professor-management-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-dhaka-college-dhaka-has-been-granted-ex-bangladesh-leave-tlg13c-6b1fb4837df37620f96747c2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cf240c0a-564b-48d3-adab-964ffe2dcccc.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mursheda Khan (18074), Associate Professor (Management) , OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Dhaka Udyan Government College, Mohammadpur, Dhaka granted Ex-Bangladesh leave",
+   "issue": "১৪৭৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mursheda-khan-18074-associate-professor-management-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-dhaka-udyan-government-college-mohammadpur-dhaka-granted-ex-bangladesh-leave-t1ip4e-6b1fb42b909f91c6d5d541da",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/93941a90-c955-45c1-9a84-5ee4134c4592.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "চাকুরি হতে বরখাস্তকরণ সংক্রান্ত",
+   "issue": "১৪৬৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/চাকুরি-হতে-বরখাস্তকরণ-সংক্রান্ত-1rl94k-6b1fb3c5e4dbc25b457dbd44",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/180a11de-7f53-4061-bd67-b45d6294f6bb.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mohammad Zakir Hossain (18335), Associate Professor (Economics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Sonargaon Government College, Sonargaon, Narayanganj Ex-Bangladesh leave",
+   "issue": "১৪৭০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-13",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mohammad-zakir-hossain-18335-associate-professor-economics-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-sonargaon-government-college-sonargaon-narayanganj-ex-bangladesh-leave-8ny0pp-6b1fb358ffa6fe30abac1f98",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/824eb83f-9239-40fa-929c-66f967bf3804.pdf"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
   },
   {
    "source": "shed",
@@ -1837,6 +2042,18 @@
     "https://rajshahieducationboard.portal.gov.bd/sites/default/files/files/rajshahieducationboard.portal.gov.bd/notices/51bac0fc_6e15_4d74_99d6_6a763e92c69e/RAJ_WEB_134.doc"
    ],
    "first_seen": "2026-12-09T18:59:42Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "জেএসসি ২০১৬ পরীক্ষার প্রধান পরীক্ষক/পরীক্ষক (চারু ও কারুকলা-১৪৮) বিতরণ ২৪/১১/২০১৬",
+   "issue": "",
+   "branch": "",
+   "date": "2016-11-21",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/জেএসসি-২০১৬-পরীক্ষার-প্রধান-পরীক্ষক-পরীক্ষক-চারু-ও-কারুকলা-১৪৮-4981a4-6919994281fc96cef9e62555",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2024/12/147ae0a8f0af43e4b0be7e0f23bb3e2e.doc"
+   ],
+   "first_seen": "2026-12-15T05:12:11Z"
   }
  ]
 }
