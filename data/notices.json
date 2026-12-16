@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-15T05:12:11Z",
+ "updated": "2026-12-16T01:14:02Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-15T05:12:11Z",
+   "last_ok": "2026-12-16T01:14:02Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-15T05:12:11Z",
+   "last_ok": "2026-12-16T01:14:02Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-15T05:12:11Z",
+   "last_ok": "2026-12-16T01:14:02Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,70 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-15T05:12:11Z",
+   "last_ok": "2026-12-16T01:14:02Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Rekha Rani (15438), Professor (Soil Science) Dhamrai Government College, Dhaka Grant Ex-Bangladesh Leave)",
+   "issue": "১৪৮৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-15",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/rekha-rani-15438-professor-soil-science-dhamrai-government-college-dhaka-grant-ex-bangladesh-leave-0zskt6-6b20d9254ee22b362e26ac05",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2b8cf2da-edad-415b-bbe9-d3eb1b4edf06.pdf"
+   ],
+   "first_seen": "2026-12-16T01:14:02Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে।",
+   "issue": "১৬৯৫",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-15",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-t2kkth-6b20dbbd64976437f4f12b2a",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1953dd10-bba5-49bc-84e5-a4142ff8fde2.pdf"
+   ],
+   "first_seen": "2026-12-16T01:14:02Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এসএসসি ২০২৭ পরীক্ষার সংযুক্ত বিদ্যালয়সহ কেন্দ্র তালিকা-সংশোধিত",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-15",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এসএসসি-২০২৭-পরীক্ষার-সংযুক্ত-বিদ্যালয়সহ-কেন্দ্র-তালিকা-সংশোধিত-abfcm9-6b20e2d3d001250361529da7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/6d085bb8-b7ca-4c7f-8413-d56b5016f112.pdf"
+   ],
+   "first_seen": "2026-12-16T01:14:02Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি ২০২৬ পরীক্ষার একাডেমিক ট্রান্সক্রিপ্ট ও টেবুলেশন শিট বিতরণ প্রসঙ্গে",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-15",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-২০২৬-পরীক্ষার-একাডেমিক-ট্রান্সক্রিপ্ট-ও-টেবুলেশন-শিট-বিতরণ-প্রসঙ্গে-01ifbk-6b20e282fd83070a3b4c30fa",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/a7609d05-1a60-4620-88d6-b5699b0a3a82.pdf"
+   ],
+   "first_seen": "2026-12-16T01:14:02Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩ সালের প্রিলিমিনারী টু মাস্টার্স পরীক্ষার উত্তরপত্র পুনঃমূল্যায়নের ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-15",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_521_pub_date_15122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-16T01:14:02Z"
+  },
   {
    "source": "shed",
    "title": "বহি: বাংলাদেশ ছুটি মঞ্জুর।",
