@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T02:27:43Z",
+ "updated": "2026-12-17T09:53:43Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-17T02:27:43Z",
+   "last_ok": "2026-12-17T09:53:43Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-17T02:27:43Z",
+   "last_ok": "2026-12-17T09:53:43Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-17T02:27:43Z",
+   "last_ok": "2026-12-17T09:53:43Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,92 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-17T02:27:43Z",
+   "last_ok": "2026-12-17T09:53:43Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার সময়সূচি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6186_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের প্রিলিমিনারি টু মাস্টার্স পরীক্ষার ইনকোর্স নম্বর অনলাইনে এন্ট্রির সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_520_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৬ সালের ব্যাচেলর অব ফিজিক্যাল এডুকেশন (বিপিএড) প্রথম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17452_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৬ সালের ব্যাচেলর অব এডুকেশন (বিএড ও বিএমএড) প্রথম সেমিস্টার পরীক্ষার ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17458_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বিবিএ (প্রফেশনাল) চতুর্থ বর্ষ ৮ম সেমিস্টারের Viva and Defense on the Project Paper মৌখিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17462_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বিবিএ (প্রফেশনাল) চতুর্থ বর্ষ ৮ম সেমিস্টারের Viva and Defense on the Project Paper পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17463_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫-২০২৬ শিক্ষাবর্ষে বাংলা, ইংরেজি, আরবি, পালি, দর্শন, ইতিহাস, ইসলামের ইতিহাস ও সংস্কৃতি এবং ইসলামিক স্টাডিজ বিষয়ে এমফিল/পিএইচডি গবেষকগণের কোর্সওয়ার্ক পরীক্ষার ফরম পূরণ ও ফি জমা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_673_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের এমএ, এমএসএস, এমবিএ, এমএসসি ও এম মিউজিক শেষপর্ব পরীক্ষার সময়সূচি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_1124_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T09:53:43Z"
+  },
   {
    "source": "shed",
    "title": "Rekha Rani (15438), Professor (Soil Science) Dhamrai Government College, Dhaka Grant Ex-Bangladesh Leave)",
