@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-17T09:53:43Z",
+ "updated": "2026-12-17T16:37:31Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-17T09:53:43Z",
+   "last_ok": "2026-12-17T16:37:31Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-17T09:53:43Z",
+   "last_ok": "2026-12-17T16:37:31Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-17T09:53:43Z",
+   "last_ok": "2026-12-17T16:37:31Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,52 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-17T09:53:43Z",
+   "last_ok": "2026-12-17T16:37:31Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের এমএ, এমএসএস, এমবিএ, এমএসসি ও এম মিউজিক প্রিলিমিনারি টু মাস্টার্স পরীক্ষার অনলাইনে ফরম পূরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_522_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T16:37:31Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষের ইনকোর্স পরীক্ষার নম্বর অনলাইনে এন্ট্রির সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6189_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T16:37:31Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ব্যাচেলর অব ফিজিক্যাল এডুকেশন (বিপিএড) ১ম সেমিস্টার পরীক্ষার পুনঃমূল্যায়নের ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17460_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T16:37:31Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার সংশোধিত সময়সূচি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-17",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6197_pub_date_17122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-17T16:37:31Z"
+  },
   {
    "source": "nu",
    "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার সময়সূচি।",
