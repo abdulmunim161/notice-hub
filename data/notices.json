@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T07:58:34Z",
+ "updated": "2026-12-19T14:13:43Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-19T07:58:34Z",
+   "last_ok": "2026-12-19T14:13:43Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-19T07:58:34Z",
+   "last_ok": "2026-12-19T14:13:43Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-19T07:58:34Z",
+   "last_ok": "2026-12-19T14:13:43Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,22 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-19T07:58:34Z",
+   "last_ok": "2026-12-19T14:13:43Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "nu",
+   "title": "পরীক্ষার ফরম পূরণ ও নিশ্চয়ন সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-19",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_2225_pub_date_19122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-19T14:13:43Z"
+  },
   {
    "source": "nu",
    "title": "সোনালী সেবা সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
