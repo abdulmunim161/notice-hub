@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T06:22:30Z",
+ "updated": "2026-12-20T13:21:54Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-20T06:22:30Z",
+   "last_ok": "2026-12-20T13:21:54Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-20T06:22:30Z",
+   "last_ok": "2026-12-20T13:21:54Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-20T06:22:30Z",
+   "last_ok": "2026-12-20T13:21:54Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,180 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-20T06:22:30Z",
+   "last_ok": "2026-12-20T13:21:54Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Permission of Extension of Duration for Foreign Employment",
+   "issue": "১৫৩৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-20",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/permission-of-extension-of-duration-for-foreign-employment-2w3utt-6b279865c2c49cb36165aca3",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/80ed301a-fe31-4a9d-998f-e10920fd18d6.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান (১৭১১)",
+   "issue": "১৭১১",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-20",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-১৭১১-28psak-6b2786cdd7cdce8ebe6e3506",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/21d064eb-2a96-4a47-a488-423c265b3cbc.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট নবায়ন করার অনুমতি প্রদান প্রসঙ্গে (২৫৪২)",
+   "issue": "২৫৪২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-20",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-নবায়ন-করার-অনুমতি-প্রদান-প্রসঙ্গে-২৫৪২-30q0xn-6b2785c184b698f0cd4b170e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8e3a9e33-e708-4fb1-9663-9a76fef48ae3.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "dshe",
+   "title": "ডিটেনশন ছুটি মঞ্জুর (২৪৯৫)",
+   "issue": "২৪৯৫",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-20",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/ডিটেনশন-ছুটি-মঞ্জুর-২৪৯৫-grdq4l-6b27845dcf0a32488d010840",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/ec8f088d-53b2-4e57-b867-686a78ed9158.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "dshe",
+   "title": "সাময়িকভাবে আর্থিক ক্ষমতাসহ ভারপ্রাপ্ত অধ্যক্ষ মনোনয়ন প্রদান (২৪৮৭/১৭)",
+   "issue": "২৪৮৭/১৭",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-20",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/সাময়িকভাবে-আর্থিক-ক্ষমতাসহ-ভারপ্রাপ্ত-অধ্যক্ষ-মনোনয়ন-প্রদান-২৪৮৭১৭-imk9de-6b27821a99a5e3dc67793689",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/abe2bd01-8e1e-42e0-9904-0f88c1dbd119.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "dshe",
+   "title": "কুতুবদিয়া সরকারি কলেজে বেসরকারি আমলে কর্মরত ০৭ জন শিক্ষক-কর্মচারীর পদ সৃজন সংক্রান্ত (২৪৯২)",
+   "issue": "২৪৯২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-20",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/কুতুবদিয়া-সরকারি-কলেজে-বেসরকারি-আমলে-কর্মরত-০৭-জন-শিক্ষক-কর্মচারীর-পদ-সৃজন-সংক্রান্ত-২৪৯২-0ksvn9-6b277eaf3c874628402d36a7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/12c8e39b-dd9c-41f4-a009-f6de6fc0af15.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৫-২০২৬ শিক্ষাবর্ষে একাদশ শ্রেণিতে অনলাইনের মাধ্যমে ভর্তিকৃত শিক্ষার্থীদের রেজিস্ট্রেশন প্রিন্ট, রেজিস্ট্রেশন কারেকশন এবং বাদপড়া রেজিস্ট্রেশন (বিটিসি) প্রসঙ্গে।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৫-২০২৬-শিক্ষাবর্ষে-একাদশ-শ্রেণিতে-অনলাইনের-মাধ্যমে-ভর্তিকৃত-শিক্ষার্থীদের-রেজিস্ট্রেশন-প্রিন্ট-রেজিস্ট্রেশন-কারেকশন-এবং-বাদপড়া-রেজিস্ট্রেশন-বিটিসি-প্রসঙ্গে-hajccl-6b27b232c6bef5c338cd8308",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/8031643b-6be3-4d87-81de-ba39e8b5c146.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "জুনিয়র বৃত্তি পরীক্ষা ২০২৬-এর ওএমআর জমাদান প্রসঙ্গে",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/জুনিয়র-বৃত্তি-পরীক্ষা-২০২৬-এর-ওএমআর-জমাদান-প্রসঙ্গে-jb4lys-6b27abbfc2c49cb36165c1b8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/ca80df4e-1885-45ce-8b85-e45cf6fedcde.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩ সালের পোস্ট গ্র্যাজুয়েট ডিপ্লোমা (পিজিডি) ইন থিয়েটার স্টাডিজ ২য় সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17465_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বি.এসসি (অনার্স) ইন AMT, KMT ও FDT দ্বিতীয় বর্ষ ৪র্থ সেমিস্টার পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17466_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বি.এড (অনার্স) চতুর্থ বর্ষ ৮ম সেমিস্টার মৌখিক পরীক্ষার সময় বৃদ্ধিকরণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17467_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের বি.এসসি (অনার্স) ইন ইলেকট্রনিক্স এন্ড কমিউনিকেশন ইঞ্জিনিয়ারিং (ECE) দ্বিতীয় বর্ষ ৪র্থ সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17468_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের এমবিএ ইন ট্যুরিজম এন্ড হসপিটালিটি ম্যানেজমেন্ট (MBA in THM) ২য় সেমিস্টার মৌখিক পরীক্ষা সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17469_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩-২০২৪ শিক্ষাবর্ষের অন-ক্যাম্পাস অ্যাডভান্সড এমবিএ প্রোগ্রামের ট্যুরিজম এন্ড হসপিটালিটি ম্যানেজমেন্ট পরীক্ষার ফলাফল ও ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_755_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি: বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে",
+   "issue": "৪৬৪",
+   "branch": "কলেজ-৪",
+   "date": "2026-12-19",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহি-বাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-877yir-6b27873b84b698f0cd4b19ae",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/959305f5-1026-45ea-8049-b82f6c3dc319.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
   {
    "source": "nu",
    "title": "পরীক্ষার ফরম পূরণ ও নিশ্চয়ন সংক্রান্ত জরুরি বিজ্ঞপ্তি।",
@@ -56,6 +224,54 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/03d43103-e0ce-4a05-acc1-8b343dfe09a3.pdf"
    ],
    "first_seen": "2026-12-20T06:22:30Z"
+  },
+  {
+   "source": "shed",
+   "title": "প্রফেসর নাজনীন আক্তার চৌধুরী (আইডি নং-৪২০৬), প্রাক্তন বিশেষ ভারপ্রাপ্ত কর্মকর্তা, (অধ্যাপক-দর্শন), মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ডাকা-এর পেনশন ও আনুতোষিক মঞ্জুরি প্রদান",
+   "issue": "৬৫০",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-17",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/প্রফেসর-নাজনীন-আক্তার-চৌধুরী-আইডি-নং-৪২০৬-প্রাক্তন-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-অধ্যাপক-দর্শন-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ডাকা-এর-পেনশন-ও-আনুতোষিক-মঞ্জুরি-প্রদান-2eyors-6b27b262cf0a32488d014124",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/5503a95e-43f9-4b0a-b51a-65357bf4f550.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mahbuba Jinnat (17463), Passport No: E00228759, Associate Professor (Bangla) , OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Debidwar Sujat Ali Government College, Cumilla has been granted Ex-Bangladesh leave",
+   "issue": "১৫১৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-17",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mahbuba-jinnat-17463-passport-no-e00228759-associate-professor-bangla-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-debidwar-sujat-ali-government-college-cumilla-has-been-granted-ex-bangladesh-leave-fsr7c6-6b2799b4de3f23703a8b097e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/94a2676d-f1fb-4055-9b51-baf5169bb637.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "shed",
+   "title": "Sajal Dhar (15732), Passport No: E00056088, Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Patiya Government College, Chattogram has been granted ExBangladesh leave",
+   "issue": "১৫২৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-17",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/sajal-dhar-15732-passport-no-e00056088-professor-physics-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-patiya-government-college-chattogram-has-been-granted-exbangladesh-leave-3rrr4e-6b279950abadcf28c8d91e82",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/01867300-3c5c-4db1-b4b9-f7cdf186b067.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "shed",
+   "title": "Shyeda Shamima Sultana (17765), Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Zaheda Safir Women’s College, Jamalpur Ex-Bangladesh leave",
+   "issue": "১৫২৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-17",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/shyeda-shamima-sultana-17765-associate-professor-physics-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-government-zaheda-safir-womens-college-jamalpur-ex-bangladesh-leave-lb1aum-6b2798e984b698f0cd4b3219",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/7d1b49f2-37f2-40b8-9d62-1d63dbf58944.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
   },
   {
    "source": "shed",
@@ -198,6 +414,42 @@
    "url": "https://www.nu.ac.bd/uploads/notices/notice_1124_pub_date_17122026.pdf",
    "files": [],
    "first_seen": "2026-12-17T09:53:43Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mohammad Khorsadul Hasan Bhuiyan (21642), Associate Professor (Bangla), OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka;Insitu: Comilla Government College, Cumilla Ex-Bangladesh leave",
+   "issue": "১৫১২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-16",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mohammad-khorsadul-hasan-bhuiyan-21642-associate-professor-bangla-osd-at-the-directorate-of-secondary-and-higher-education-dshe-dhakainsitu-comilla-government-college-cumilla-ex-bangladesh-leave-mwxw3c-6b27b86d8278e9d88074ef77",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/b86807b7-15de-4a85-9594-04a1c7f71791.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "shed",
+   "title": "Shakila Rasul (16876), Associate Professor (Economics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Government Hazi Mohammad Mohsin College, Chattogram Ex-Bangladesh leave",
+   "issue": "১৫২৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-16",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/shakila-rasul-16876-associate-professor-economics-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-government-hazi-mohammad-mohsin-college-chattogram-ex-bangladesh-leave-ibb3l4-6b27b807751b170d6a6f7394",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/55683bea-bbe1-42b2-85c8-b3f044891916.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
+  },
+  {
+   "source": "shed",
+   "title": "Sonzida Hakim (16910), Associate Professor (Bangla), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Savar Government College, Savar, Dhaka has been granted ExBangladesh leave",
+   "issue": "১৫২৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-16",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/sonzida-hakim-16910-associate-professor-bangla-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-savar-government-college-savar-dhaka-has-been-granted-exbangladesh-leave-fslyvz-6b27b643751b170d6a6f7302",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/114f8e0c-511f-428d-9f6e-326fbacde8e2.pdf"
+   ],
+   "first_seen": "2026-12-20T13:21:54Z"
   },
   {
    "source": "shed",
