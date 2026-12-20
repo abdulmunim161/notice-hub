@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T13:21:54Z",
+ "updated": "2026-12-20T18:24:46Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-20T13:21:54Z",
+   "last_ok": "2026-12-20T18:24:46Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-20T13:21:54Z",
+   "last_ok": "2026-12-20T18:24:46Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-20T13:21:54Z",
+   "last_ok": "2026-12-20T18:24:46Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,32 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-20T13:21:54Z",
+   "last_ok": "2026-12-20T18:24:46Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের গণমাধ্যম ও সাংবাদিকতায় মাস্টার্স (১ম পর্ব) পরীক্ষার ফরম পূরণের সময়সীমা বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17470_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T18:24:46Z"
+  },
+  {
+   "source": "nu",
+   "title": "e-Tender Notice: Servicing & Maintenance work and Potential Spare Parts of 10 Units Generator for NU Campus, Data Center and City office, Dhanmondi at National University, Bangladesh.",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-20",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_7969_pub_date_20122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-20T18:24:46Z"
+  },
   {
    "source": "shed",
    "title": "Permission of Extension of Duration for Foreign Employment",
