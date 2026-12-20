@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-20T00:59:41Z",
+ "updated": "2026-12-20T06:22:30Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-20T00:59:41Z",
+   "last_ok": "2026-12-20T06:22:30Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-20T00:59:41Z",
+   "last_ok": "2026-12-20T06:22:30Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-20T00:59:41Z",
+   "last_ok": "2026-12-20T06:22:30Z",
    "error": "",
    "rows": 10
   },
@@ -29,7 +29,7 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-20T00:59:41Z",
+   "last_ok": "2026-12-20T06:22:30Z",
    "error": "",
    "rows": 30
   }
@@ -44,6 +44,30 @@
    "url": "https://www.nu.ac.bd/uploads/notices/notice_2225_pub_date_19122026.pdf",
    "files": [],
    "first_seen": "2026-12-19T14:13:43Z"
+  },
+  {
+   "source": "shed",
+   "title": "Professor Shahanaj Parvin (9777), Passport No: E00256135, Vice-Principal, Eden Mohila College, Dhaka has been granted earned leave on full average pay (Ex-Bangladesh leave)",
+   "issue": "১৫৩০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-18",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/professor-shahanaj-parvin-9777-passport-no-e00256135-vice-principal-eden-mohila-college-dhaka-has-been-granted-earned-leave-on-full-average-pay-ex-bangladesh-leave-8dynw8-6b276a07c6bef5c338cd2a79",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/03d43103-e0ce-4a05-acc1-8b343dfe09a3.pdf"
+   ],
+   "first_seen": "2026-12-20T06:22:30Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব মোছা: শামিমা সুলতানা (১৬৯১৪), মূলপদ: সহযোগ অধ্যাপক (রাষ্ট্রবিজ্ঞান), প্রেষণে ইউনেস্কো জাতীয় কমিশন (বিএনসিইউ), ঢাকা কে অধ্যয়নের অনুমতি প্রদান",
+   "issue": "১৫২৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-17",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-মোছা-শামিমা-সুলতানা-১৬৯১৪-মূলপদ-সহযোগ-অধ্যাপক-রাষ্ট্রবিজ্ঞান-প্রেষণে-ইউনেস্কো-জাতীয়-কমিশন-বিএনসিইউ-ঢাকা-কে-অধ্যয়নের-অনুমতি-প্রদান-kv44mk-6b276a7dcf0a32488d00d8d5",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/74b2bbf9-1ff6-4235-86d5-940a99224a8b.pdf"
+   ],
+   "first_seen": "2026-12-20T06:22:30Z"
   },
   {
    "source": "nu",
