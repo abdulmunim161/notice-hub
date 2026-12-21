@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T08:57:01Z",
+ "updated": "2026-12-21T18:59:30Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-21T08:57:01Z",
+   "last_ok": "2026-12-21T18:59:30Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-21T08:57:01Z",
+   "last_ok": "2026-12-21T18:59:30Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-21T08:57:01Z",
+   "last_ok": "2026-12-21T18:59:30Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,160 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-21T08:57:01Z",
+   "last_ok": "2026-12-21T18:59:30Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Mohammad Feroz Alam (15259), Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Government Devendra College, Manikganj Ex-Bangladesh leave",
+   "issue": "১৫৪৬",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mohammad-feroz-alam-15259-associate-professor-physics-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-government-devendra-college-manikganj-ex-bangladesh-leave-6curc6-6b29047acf0a32488d01b374",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/1c3a1bc1-4a29-46c3-bbcd-8da47c9a3eb9.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "shed",
+   "title": "প্রফেসর শাহজাদি আজিজা রায়হান (আইডি-২০১৯), প্রাক্তন বিশেষ ভারপ্রাপ্ত কর্মকর্তা, অধ্যাপক-হিসাববিজ্ঞান, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা-এর পেনশন ও আনুতোষিক মঞ্জুরি প্রদান",
+   "issue": "৬৫২",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/প্রফেসর-শাহজাদি-আজিজা-রায়হান-আইডি-২০১৯-প্রাক্তন-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-অধ্যাপক-হিসাববিজ্ঞান-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-এর-পেনশন-ও-আনুতোষিক-মঞ্জুরি-প্রদান-vszecy-6b28fe7d0d37284868a6a5c9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/e953a726-29f6-4607-bc6a-54f20717337e.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "shed",
+   "title": "মো: তৌহিদুল ইসলাম, প্রভাষক (ইতিহাস), নীলফামারী সরকারি মহিলা কলেজ, নীলফামারী এর পূর্বতন চাকুরি ধারাবাহিকতাররক্ষা",
+   "issue": "৬৬৪",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/মো-তৌহিদুল-ইসলাম-প্রভাষক-ইতিহাস-নীলফামারী-সরকারি-মহিলা-কলেজ-নীলফামারী-এর-পূর্বতন-চাকুরি-ধারাবাহিকতাররক্ষা-nbfs6l-6b28eb9699a5e3dc6779d470",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/ca1cd0f8-acb2-433d-80a4-c50801f72ce4.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "shed",
+   "title": "আখতার জাহান, প্রভাষক (বাংলা), গাবতলী সরকারি কলেজ, গাবতলী, বগুড়া এর পূর্বতন চাকুরি ধারাবাহিকতাররক্ষা",
+   "issue": "৬৬১",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/আখতার-জাহান-প্রভাষক-বাংলা-গাবতলী-সরকারি-কলেজ-গাবতলী-বগুড়া-এর-পূর্বতন-চাকুরি-ধারাবাহিকতাররক্ষা-g7wj24-6b28eb20abadcf28c8d997fb",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/ce2b998a-be8e-43c1-9659-cad3ff1e4b77.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "shed",
+   "title": "দেবী চৌধুরী, প্রভাষক. গণিত, সরকারি সা'দত কলেজ, করটিয়া, টাঙ্গাইল এর পূর্বতন চাকুরি ধারাবাহিকতাররক্ষা",
+   "issue": "৬৬২",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/দেবী-চৌধুরী-প্রভাষক-গণিত-সরকারি-সাদত-কলেজ-করটিয়া-টাঙ্গাইল-এর-পূর্বতন-চাকুরি-ধারাবাহিকতাররক্ষা-6f2nql-6b28eaaf0d37284868a689b9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/d902f42a-d3ff-43ee-9a5f-cf3c72679e32.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অভোগকৃত ছুটি মঞ্জুর প্রসঙ্গে",
+   "issue": "১৭৩৪",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-21",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অভোগকৃত-ছুটি-মঞ্জুর-প্রসঙ্গে-vo43yh-6b28fe903c874628402e00d7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4105b5b3-f0b9-42de-8cee-576e1f02582a.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (১৭১৭)",
+   "issue": "১৭১৭",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-21",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-১৭১৭-6ws21b-6b28fafda3811bf3614c7d48",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0f15f9b3-00ba-4a9d-82cd-45a0fc40ff94.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৫৪৪",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-21",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-jhgh3q-6b28f6f80d37284868a69a9b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1bfaa86a-a25f-45a5-a443-a76bd3a82cd1.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৫৪৪, ২৫৪৫, ২৫৪৭, ২৫৪৮, ২৫৪৯)",
+   "issue": "২৫৪৪, ২৫৪৫, ২৫৪৭, ২৫৪৮, ২৫৪৯",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-21",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৫৪৪-২৫৪৫-২৫৪৭-২৫৪৮-২৫৪৯-q8rh2s-6b28f663fd33580bcff51052",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/576f5b30-2f0e-4698-b47f-d403b5a91830.pdf"
+   ],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের মাস্টার্স শেষপর্ব পরীক্ষার অনলাইনে ইনকোর্স নম্বর এন্ট্রি, ফরম পূরণ ও নিশ্চয়নের সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-21",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_1127_pub_date_21122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের বি.এসসি অনার্স ইন CSE, ECE, বিবিএ (প্রফেশনাল), THM, টিএসটি, থিয়েটার এন্ড মিডিয়া স্টাডিজ, অ্যারোনিক্যাল এন্ড এভিয়েশন সায়েন্স এবং বিবিএ ইন এভিয়েশন সায়েন্স প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-21",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17483_pub_date_21122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রি (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার অনলাইনে ইনকোর্স নম্বর এন্ট্রি ও ফরম পূরণের সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-21",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6202_pub_date_21122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
+  {
+   "source": "nu",
+   "title": "আন্তঃকলেজ সাংস্কৃতিক ও বিতর্ক প্রতিযোগিতা-২০২৬ এর বিভাগীয় পর্যায়ের বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-21",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_3082_pub_date_21122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-21T18:59:30Z"
+  },
   {
    "source": "shed",
    "title": "Suprovat Roy (17073), Passport No: E00163945, Associate Professor (English), OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Bhandaria Government College, Pirojpur has been granted Ex-Bangladesh leave",
