@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T08:56:50Z",
+ "updated": "2026-12-22T16:48:32Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-22T08:56:50Z",
+   "last_ok": "2026-12-22T16:48:32Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-22T08:56:50Z",
+   "last_ok": "2026-12-22T16:48:32Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-22T08:56:50Z",
+   "last_ok": "2026-12-22T16:48:32Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,44 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-22T08:56:50Z",
+   "last_ok": "2026-12-22T16:48:32Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "ডিটেনশন মঞ্চুর",
+   "issue": "২৫০৩",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/ডিটেনশন-মঞ্চুর-0ujllh-6b2a4886fd33580bcff5a80e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1e0d5204-3de7-4cf9-940f-15e1bfce0229.pdf"
+   ],
+   "first_seen": "2026-12-22T16:48:32Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ৪র্থ বর্ষ পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-22",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_5614_pub_date_22122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-22T16:48:32Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের বি.এসসি (অনার্স) AMT, KMT, FDT ও বি.এড (অনার্স) ১ম বর্ষ ১ম সেমিস্টার এবং ২০২৪ সালের বিবিএ (প্রফেশনাল) ও বি.এড (অনার্স) ২য় বর্ষ ৪র্থ সেমিস্টার পরীক্ষার ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-22",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17500_pub_date_22122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-22T16:48:32Z"
+  },
   {
    "source": "shed",
    "title": "Mohammad Sirajul Haque (17787), Passport No: E00211690, Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Government Ashek Mahmud College, Jamalpur has been granted Ex-Bangladesh leave",
