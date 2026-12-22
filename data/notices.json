@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-22T01:27:52Z",
+ "updated": "2026-12-22T08:56:50Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-22T01:27:52Z",
+   "last_ok": "2026-12-22T08:56:50Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-22T01:27:52Z",
+   "last_ok": "2026-12-22T08:56:50Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-22T01:27:52Z",
+   "last_ok": "2026-12-22T08:56:50Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,282 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-22T01:27:52Z",
+   "last_ok": "2026-12-22T08:56:50Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Mohammad Sirajul Haque (17787), Passport No: E00211690, Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Government Ashek Mahmud College, Jamalpur has been granted Ex-Bangladesh leave",
+   "issue": "১৫৫০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mohammad-sirajul-haque-17787-passport-no-e00211690-associate-professor-physics-osd-at-the-directorate-of-secondary-and-higher-education-dshe-dhaka-insitu-government-ashek-mahmud-college-jamalpur-has-been-granted-ex-bangladesh-leave-ezofsg-6b2a2059c2c49cb3616689f2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/08c058fc-a7ae-4256-b9bf-247e2f74b72d.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৪৫০",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-kapn81-6b2a1fa0fd33580bcff5719d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/1ecf685d-1706-4f59-b28d-85d1247e13f9.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৫০০",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-x3std5-6b2a18493c874628402e472a",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/866fb6bb-a740-48b5-8cee-be42feb15fb5.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বিসিএস (সাধারণ শিক্ষ) ক্যাডারের কর্মকর্তাদের পিআরএল গমনের সুবিধার্থে মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তরে বিশেষ ভারপ্রাপ্ত কর্মকর্তা পদে বদলীভিত্তিক পদায়ন সংক্রান্ত।",
+   "issue": "২৫০৪",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষ-ক্যাডারের-কর্মকর্তাদের-পিআরএল-গমনের-সুবিধার্থে-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তরে-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-পদে-বদলীভিত্তিক-পদায়ন-সংক্রান্ত-hom17u-6b2a37c2a1c4e13bec79c2ae",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/d26a0d60-03e6-47b1-92e5-dad7340f26ec.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃ বাংলাদেশ ছুটি মঞ্জুর (২৫৮০)",
+   "issue": "২৫৮০",
+   "branch": "সরকারি কলেজ শাখা - ২",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃ-বাংলাদেশ-ছুটি-মঞ্জুর-২৫৮০-s44gb9-6b2a2855de3f23703a8c1d7b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/07a4f9fa-b1b7-4aee-9b1e-2a3136ca5be8.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (১৭৩৬)",
+   "issue": "১৭৩৬",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-১৭৩৬-5jqo8s-6b2a25eede3f23703a8c1625",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/81ff587e-0c70-4fe8-b430-bab2d5afaa4e.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান (৪৭৯)",
+   "issue": "৪৭৯",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-৪৭৯-aqd3ny-6b2a24ae8278e9d88075c644",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7da99e2f-9fd9-472d-a8af-2998242e5712.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান (১৫৭৮)",
+   "issue": "১৫৭৮",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-১৫৭৮-8zulir-6b2a228b99a5e3dc677a43cd",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8ce895ac-9d08-493d-a3c3-2958bee2a75b.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "ডিটেনশন মঞ্চুর",
+   "issue": "২৫০৩",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/ডিটেনশন-মঞ্চুর-dj101p-6b2a14fe336a2d818a15395f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/285c71e0-73e8-44ae-9a0d-1b72a6e80066.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান",
+   "issue": "২৫০৫",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-h6ojtl-6b2a1461763d548cd5003fb8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/c65449f9-f14a-40b5-a3df-af1acf9f16d8.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৪০৬)",
+   "issue": "২৪০৬",
+   "branch": "সরকারি কলেজ শাখা -২",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৪০৬-0tlvpz-6b2a01ea34a760af09e41764",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2e16dfce-ace2-40b4-867e-7b59138dd94b.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে",
+   "issue": "২৪০৬",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-jautc1-6b29f7211d92000e8ab974a7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/fe25bf34-27cc-4774-a33f-e39c77403464.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান (৪৬২)",
+   "issue": "৪৬২",
+   "branch": "সরকারি কলেজ - ৪",
+   "date": "2026-12-22",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-৪৬২-fif9vb-6b29f71a34a760af09e4062c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/26f9247e-0e49-4bfb-ba1f-a9787000fa16.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৬ সালের সমন্বিত ১০ টি কোর্সের প্রথম বর্ষ ১ম সেমিস্টার পরীক্ষার ফরম পূরনের সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-22",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17490_pub_date_22122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "nu",
+   "title": "বিএড কোর্সে অধিভুক্তি চূড়ান্তভাবে বাতিল প্রসঙ্গে।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-22",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_16788_pub_date_22122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ডিগ্রী (পাস) ও সার্টিফিকেট কোর্স ৩য় বর্ষ পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-22",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_6201_pub_date_22122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "Nazmoon Ara (6993), Passport No: B00930506, Professor (Chemistry), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Tongi Government College, Gazipur has been granted Ex-Bangladesh leave",
+   "issue": "১৫৪৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/nazmoon-ara-6993-passport-no-b00930506-professor-chemistry-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-tongi-government-college-gazipur-has-been-granted-ex-bangladesh-leave-afgu2u-6b2a231ef74b4f80fa0660d9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/365f22b9-5201-4ce5-af21-2b479d62aacb.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "Kazi Arafat Hossain (14352), Passport No: E00253758, Associate Professor (Political Science), Gopalganj Government College, Gopalganj has been granted Ex-Bangladesh leave",
+   "issue": "১৫৪৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/kazi-arafat-hossain-14352-passport-no-e00253758-associate-professor-political-science-gopalganj-government-college-gopalganj-has-been-granted-ex-bangladesh-leave-a2smek-6b2a2295fd33580bcff5770e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/22f3a7a6-56f5-4656-9d2f-22f3eff11ca1.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "Md. Shoriful Islam (13459), Passport No. F00026208, Associate Professor (English), Rajshahi Government City College, Rajshahi has been granted Ex-Bangladesh leave",
+   "issue": "১৫৪৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-shoriful-islam-13459-passport-no-f00026208-associate-professor-english-rajshahi-government-city-college-rajshahi-has-been-granted-ex-bangladesh-leave-ebf8bj-6b2a223634a760af09e4466d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/65ae3d15-714a-4af9-9cfb-7ed6cac79e5d.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "মাকসুদা আক্তার (আইডি-০১৭৭০৭), সহযোগী অধ্যাপক, ইংরেজি, বিশেষ ভারপ্রাপ্ত কর্মকর্তা, কে চাকরি হতে অব্যাহতি প্রদান",
+   "issue": "৬৬০",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/মাকসুদা-আক্তার-আইডি-০১৭৭০৭-সহযোগী-অধ্যাপক-ইংরেজি-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-কে-চাকরি-হতে-অব্যাহতি-প্রদান-s1xv1e-6b2a0e7e3c874628402e3cca",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/7793d2c7-d36f-4afb-83ce-119499a1cee6.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "মো: আমিনুর রহমান (আইডি-০১৮০৮৭), সহযোগী অধ্যাপক. গণিত, বিশেষ ভারপ্রাপ্ত কর্মকর্তা মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা কে চাকরি হতে অব্যাহতি প্রদান",
+   "issue": "৬৫৯",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/মো-আমিনুর-রহমান-আইডি-০১৮০৮৭-সহযোগী-অধ্যাপক-গণিত-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-কে-চাকরি-হতে-অব্যাহতি-প্রদান-pie49d-6b2a0e2d39a69da02f8b60bf",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/5c3149e1-2e27-4540-bab3-aaf61e234874.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "মরহুম প্রফেসর মো: মাঈন উদ্দীন পাটওয়ারী (আইডি নং-১০৯১০), প্রাক্তন বিশেষ ভারপ্রাপ্ত কর্মকর্তা, (অধ্যাপক, রাষ্ট্রবিজ্ঞান), মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা এর আয়ন ব্যয়ন কর্মকর্তা (ডিডিও) নিয়োগ প্রসঙ্গে",
+   "issue": "৬৫৬",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/মরহুম-প্রফেসর-মো-মাঈন-উদ্দীন-পাটওয়ারী-আইডি-নং-১০৯১০-প্রাক্তন-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-অধ্যাপক-রাষ্ট্রবিজ্ঞান-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-এর-আয়ন-ব্যয়ন-কর্মকর্তা-ডিডিও-নিয়োগ-প্রসঙ্গে-ggzv2x-6b2a0ccea1c4e13bec7987f8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/8a852400-857b-4fe4-b872-08aab65e908c.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৪৪৯",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-21",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-d6my5a-6b2a0c03abadcf28c8d9e4a2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/17224134-d996-42d7-8d17-12cb30bc5888.pdf"
+   ],
+   "first_seen": "2026-12-22T08:56:50Z"
+  },
   {
    "source": "shed",
    "title": "Mohammad Feroz Alam (15259), Associate Professor (Physics), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Government Devendra College, Manikganj Ex-Bangladesh leave",
