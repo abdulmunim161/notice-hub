@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T02:23:52Z",
+ "updated": "2026-12-23T10:04:42Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-23T02:23:52Z",
+   "last_ok": "2026-12-23T10:04:42Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-23T02:23:52Z",
+   "last_ok": "2026-12-23T10:04:42Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-23T02:23:52Z",
+   "last_ok": "2026-12-23T10:04:42Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,272 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-23T02:23:52Z",
+   "last_ok": "2026-12-23T10:04:42Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৫০৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-23",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-m9wk2u-6b2b96cdf74b4f80fa071026",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/24ab91de-e438-41cb-a7e9-a54b2e4dcf49.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৫০৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-23",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-zxxss0-6b2b86920d37284868a7bbf7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/e203264b-f292-4b28-8f35-87969c63172d.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৫০৩",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-23",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-o79i0b-6b2b866299a5e3dc677b1613",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/8719bc25-2957-4396-83a9-9228bb838da3.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "৪৮৩",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-q57362-6b2b8e6a575e2c08e97c1178",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b745a387-bb1e-42c6-9509-5ec156289251.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "৪৮১",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-d6qtql-6b2b8e2f99a5e3dc677b1f8b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/83e71e71-0f00-4d09-9570-581857866f93.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "৪৭১",
+   "branch": "সরকরি কলেজ শাখা-৪",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-fzgb74-6b2b7ab3751b170d6a70fa37",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4cf661cd-b021-4f72-9f0b-6ed5482df543.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অপেক্ষমান ছুটি",
+   "issue": "২৫০৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অপেক্ষমান-ছুটি-8mavze-6b2b7142336a2d818a15da85",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/26128cb9-168e-4a0c-8224-96f1b4f6569b.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১০৪১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-lscfsn-6b2b514acf0a32488d027460",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/368227af-94ba-4f8c-8891-9df6877bb783.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৫৭৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-q00kxk-6b2b4314a1c4e13bec79f126",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/19e731b7-a6a2-4120-b7e7-bdf609cfacda.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "১৭৪১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-hjc3er-6b2b416899a5e3dc677aa635",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/119092a5-6a11-4e53-a76e-45797d258a88.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৫৮১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-2iz7xl-6b2b40f8763d548cd50090ef",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/61242b18-f588-4f57-a062-7ddd9965a15e.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৭২৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-zc3a5n-6b2b407ed7cdce8ebe6f7944",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/350bea36-b172-4c60-966f-1c272fa5f0c1.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৬৫৯",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-23",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-civbba-6b2b4031d7cdce8ebe6f790c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8a10af07-912f-4a4e-a8fe-dc3358fcd2ec.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "শিক্ষার গুণগত মান নিশ্চিতকরণের লক্ষ্যে জাতীয় বিশ্ববিদ্যালয় অধিভুক্ত কলেজ/শিক্ষাপ্রতিষ্ঠান পরিষ্কার-পরিচ্ছন্নতা বজায় রাখা ও ডেঙ্গু প্রতিরোধের পাশাপাশি মাদকাসক্তি, ইভটিজিং, সাইবার বুলিং এবং কিশোর গ্যাংয়ের বিস্তার রোধে কার্যকর পদক্ষেপ গ্রহণ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-23",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_624_pub_date_23122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ৪র্থ বর্ষ পরীক্ষার সাদা উত্তরপত্র বিতরণ প্রসঙ্গে।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-23",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_2845_pub_date_23122026.PDF",
+   "files": [],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "প্রফেসর ওয়াহিদা বেগম (আইডি-৪০৮১), প্রাক্তন বিশেষ ভারপ্রাপ্ত কর্মকর্তা, (অধ্যাকপক-অর্থনীতি), মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা এর পেনশন ও আনুতোষিক মঞ্জুরি প্রদান",
+   "issue": "৬৬৭",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/প্রফেসর-ওয়াহিদা-বেগম-আইডি-৪০৮১-প্রাক্তন-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-অধ্যাকপক-অর্থনীতি-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-এর-পেনশন-ও-আনুতোষিক-মঞ্জুরি-প্রদান-b0ao79-6b2b8702336a2d818a15ef5b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/138d4c11-b8b5-4960-91bd-7405892f4797.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৫০১",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-vkax7u-6b2b6450de3f23703a8c8e5e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cc2b3594-3f2b-4f05-8712-bfae466245ef.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিএইচডি ডিগ্রি সনদের যথার্থতা যাচাই",
+   "issue": "১৫৫৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিএইচডি-ডিগ্রি-সনদের-যথার্থতা-যাচাই-s048j8-6b2b58c834a760af09e4be3d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/bbf62e74-5a37-4e8f-9b0e-0e95ffa481f5.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিএইচডি ডিগ্রি সনদের যথার্থতা যাচাই",
+   "issue": "১৫৫৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিএইচডি-ডিগ্রি-সনদের-যথার্থতা-যাচাই-ls3v8q-6b2b57d70d37284868a78600",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/9fa1ffcf-d236-42a6-96fb-b4b1bdcfeebc.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিএইচডি ডিগ্রি সনদের যথার্থতা যাচাই",
+   "issue": "১৫৫৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিএইচডি-ডিগ্রি-সনদের-যথার্থতা-যাচাই-7f66fu-6b2b56e2575e2c08e97bbff6",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/994d3b03-0520-41b7-8b53-80eedb9bb54b.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "প্রভাষক পদে নিয়োগপ্রাপ্ত কর্মকর্তাগণের যোগদান গৃহীত",
+   "issue": "৪৫১",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/প্রভাষক-পদে-নিয়োগপ্রাপ্ত-কর্মকর্তাগণের-যোগদান-গৃহীত-4cmjxw-6b2b566239a69da02f8bfae8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/a2d8341b-7f11-40d7-be4d-e4c8fef9f1c2.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
+  {
+   "source": "shed",
+   "title": "Md. Humayun Kabir (13282), Associate Professor (Zoology), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: Government Shaheed Suhrawardy College, Dhaka (Ex-Bangladesh leave)",
+   "issue": "১৫৫১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-22",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-humayun-kabir-13282-associate-professor-zoology-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-government-shaheed-suhrawardy-college-dhaka-ex-bangladesh-leave-c5b1xf-6b2b55d22f9736b978a5c7f5",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/0aa8169f-da3d-47de-8672-2080c25f3c33.pdf"
+   ],
+   "first_seen": "2026-12-23T10:04:42Z"
+  },
   {
    "source": "dshe",
    "title": "ডিটেনশন মঞ্চুর",
