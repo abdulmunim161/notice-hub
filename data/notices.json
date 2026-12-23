@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T10:04:42Z",
+ "updated": "2026-12-23T17:20:25Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-23T10:04:42Z",
+   "last_ok": "2026-12-23T17:20:25Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-23T10:04:42Z",
+   "last_ok": "2026-12-23T17:20:25Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-23T10:04:42Z",
+   "last_ok": "2026-12-23T17:20:25Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,46 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-23T10:04:42Z",
+   "last_ok": "2026-12-23T17:20:25Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Japanese Grant Aid for Human Resource Development Scholarship (JDS) প্রাপ্তির লক্ষ্যে আবেদন করার অনুমতি প্রদান",
+   "issue": "১৫৫৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-23",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/japanese-grant-aid-for-human-resource-development-scholarship-jds-প্রাপ্তির-লক্ষ্যে-আবেদন-করার-অনুমতি-প্রদান-exzjy5-6b2ba1a7f74b4f80fa071d49",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/01958acd-0743-47ad-b4ed-351958994aa1.pdf"
+   ],
+   "first_seen": "2026-12-23T17:20:25Z"
+  },
+  {
+   "source": "shed",
+   "title": "Japanese Grant Aid for Human Resource Development Scholarship (JDS) প্রাপ্তির লক্ষ্যে আবেদন করার অনুমতি প্রদান",
+   "issue": "১৫৫৬",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-23",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/japanese-grant-aid-for-human-resource-development-scholarship-jds-প্রাপ্তির-লক্ষ্যে-আবেদন-করার-অনুমতি-প্রদান-kw96u3-6b2ba1373c874628402f2686",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/abe9f2c8-e39f-438f-8692-e258ffc60936.pdf"
+   ],
+   "first_seen": "2026-12-23T17:20:25Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের মাস্টার্স অব এপ্লাইড ক্রিমিনোলজি এন্ড পুলিশ ম্যানেজমেন্ট (MACPM) ২য় সেমিস্টার পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-23",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17506_pub_date_23122026.PDF",
+   "files": [],
+   "first_seen": "2026-12-23T17:20:25Z"
+  },
   {
    "source": "shed",
    "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
