@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T10:41:11Z",
+ "updated": "2026-12-24T17:46:05Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-24T10:41:11Z",
+   "last_ok": "2026-12-24T17:46:05Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-24T10:41:11Z",
+   "last_ok": "2026-12-24T17:46:05Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-24T10:41:11Z",
+   "last_ok": "2026-12-24T17:46:05Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,98 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-24T10:41:11Z",
+   "last_ok": "2026-12-24T17:46:05Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৭১৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-xd2x7n-6b2cfc916d28c67c7c1d225b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/d4d74a68-4391-4744-ad10-05db1aed6ba8.pdf"
+   ],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৭২৪",
+   "branch": "সরকারি কলেজ -৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-rosv70-6b2cf9fc99a5e3dc677bb9dd",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1f92684c-2d59-4948-af46-e5989f7647fb.pdf"
+   ],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি: বাংলাদেশ",
+   "issue": "৪৭১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহি-বাংলাদেশ-6b2cf8ba1d92000e8abb1184",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/028b57df-c304-4e24-854d-e165930efecf.pdf"
+   ],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৩ সালের প্রিলিমিনারি টু মাস্টার্স পরীক্ষায় অসদুপায় অবলম্বনের দায়ে অভিযুক্ত পরীক্ষার্থীদের শাস্তির মেয়াদসহ তালিকা প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_523_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "nu",
+   "title": "সাংস্কৃতিক ও অডিও-ভিজ্যুয়াল প্রতিযোগিতা এবং দেশব্যাপী প্রচারাভিযান সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_3093_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের মাস্টার্স অব স্পেশাল এডুকেশন (এমএসএড) পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17515_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের মাস্টার্স অব ফিজিক্যাল এডুকেশন (এমপিএড) ১ম সেমিস্টার পরীক্ষার চূড়ান্ত ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17516_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের ব্যাচেলর অব স্পেশাল এডুকেশন (বিএসএড) মৌখিক পরীক্ষার নম্বর ও বিল এন্ট্রির সময় বৃদ্ধি সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_17517_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T17:46:05Z"
+  },
   {
    "source": "dshe",
    "title": "বহি: বাংলাদেশ ছুটি",
