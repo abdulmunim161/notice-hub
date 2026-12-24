@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-24T03:17:03Z",
+ "updated": "2026-12-24T10:41:11Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-24T03:17:03Z",
+   "last_ok": "2026-12-24T10:41:11Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-24T03:17:03Z",
+   "last_ok": "2026-12-24T10:41:11Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-24T03:17:03Z",
+   "last_ok": "2026-12-24T10:41:11Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,182 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-24T03:17:03Z",
+   "last_ok": "2026-12-24T10:41:11Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহি: বাংলাদেশ ছুটি",
+   "issue": "১৭৩৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহি-বাংলাদেশ-ছুটি-f0kw51-6b2cf67dabadcf28c8db50e8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4a25f0b2-128b-4258-b64b-4c15e48018fe.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি: বাংলাদেশ ছুটি",
+   "issue": "৪৪৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহি-বাংলাদেশ-ছুটি-wt5i0p-6b2cf1b4336a2d818a168a9b",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a3f16eeb-2e86-4faf-bb00-36f3b179b2c3.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অগ্রীম বর্ধিত বেতন মঞ্জুর (২৬০৮)",
+   "issue": "২৬০৮",
+   "branch": "সরকারি কলেজ শাখা -২",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অগ্রীম-বর্ধিত-বেতন-মঞ্জুর-২৬০৮-7rjakz-6b2cf064d7cdce8ebe707663",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/d1dbb71e-afc1-4c66-a306-0b5db73951e1.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্টের নিমিত্তে অনাপত্তি (২৫৮১,২৫৮২,২৫৮৬,২৫৮৮,২৫৯৪,২৫৯৫,২৫৯৬)",
+   "issue": "২৫৮১,২৫৮২,২৫৮৬,২৫৮৮,২৫৯৪,২৫৯৫,২৫৯৬",
+   "branch": "সরকারি কলেজ শাখা -২",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্টের-নিমিত্তে-অনাপত্তি-২৫৮১২৫৮২২৫৮৬২৫৮৮২৫৯৪২৫৯৫২৫৯৬-2othdt-6b2cef93d7d852c6425a25c2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bff2c82a-3616-4faa-b174-0e281eb651cb.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা",
+   "issue": "২৫১৬,",
+   "branch": "সরকারি কলেজ -৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-m1isbi-6b2cee79336a2d818a168820",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/75c95307-40e4-4076-ac8f-da1a5f6341c6.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহিঃ বাংলাদেশ ছুটি মঞ্জুর (২৫৯৮,২৫৯৯,২৬০১,২৬০২,২৬০৩,২৬০৪,২৬০৫,২৬০৬,২৬০৭,২৬০৯,২৬১০,২৬১১,২৬১২,২৬১৩)",
+   "issue": "২৫৯৮,২৫৯৯,২৬০১,২৬০২,২৬০৩,২৬০৪,২৬০৫,২৬০৬,২৬০৭,২৬০৯,২৬১০,২৬১১,২৬১২,২৬১৩",
+   "branch": "সরকারি কলেজ শাখা - ২",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃ-বাংলাদেশ-ছুটি-মঞ্জুর-২৫৯৮২৫৯৯২৬০১২৬০২২৬০৩২৬০৪২৬০৫২৬০৬২৬০৭২৬০৯২৬১০২৬১১২৬১২২৬১৩-kmb5on-6b2cee98a1c4e13bec7ae0b2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2c69eace-0c17-4823-a7f7-e9a91d27fce9.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে",
+   "issue": "৪৮৭",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-sz6lxr-6b2ce679de3f23703a8d63ec",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e96bc29c-4c8b-4aea-8ffa-2fd5dab5424a.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৭৪৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-yqtciu-6b2ce581763d548cd5017050",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/47b351b3-4460-4784-84ed-81f65f5258e5.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে",
+   "issue": "১৭৪০",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-tlrc08-6b2ce49ad7d852c6425a1678",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/45d14852-5cbd-4907-b938-aa051da03f7e.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান প্রসঙ্গে",
+   "issue": "২৫১৯",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-24",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-প্রসঙ্গে-w1uydq-6b2ce4431d92000e8abaf673",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/69704e45-0e05-492e-8a5b-112e702a3efe.pdf"
+   ],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৬-২০২৭ স্কিল-বেইজড পিজিডি প্রোগ্রামে ভর্তির ফলাফল প্রকাশ সংক্রান্ত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_152_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "nu",
+   "title": "জাতীয় বিশ্ববিদ্যালয়ের অধিভুক্ত বেসরকারি কলেজ ও শিক্ষাপ্রতিষ্ঠানে কর্মরত শিক্ষকদের পদোন্নতি প্রদানে সংশ্লিষ্ট রেগুলেশন অনুসরণ এবং TMIS-এ পদবি পরিবর্তন সংক্রান্ত প্রজ্ঞাপন।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_16888_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "nu",
+   "title": "শীতকালীন ছুটি উপলক্ষে ২৭ থেকে ৩১ ডিসেম্বর ২০২৬ পর্যন্ত জাতীয় বিশ্ববিদ্যালয়ের সকল অফিস বন্ধ সংক্রান্ত অফিস আদেশ।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_8208_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫-২০২৬ শিক্ষাবর্ষে স্কুল অব হিউম্যানিটিস অ্যান্ড ল-এর অধীনে এমফিল ও পিএইচডি প্রোগ্রামের কোর্সওয়ার্ক পরীক্ষার ফরম পূরণের সময়সীমা বৃদ্ধি সংক্রান্ত সংশোধিত বিজ্ঞপ্তি।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_673_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
+  {
+   "source": "nu",
+   "title": "e-Tender Notice: Procurement of Gift Items (Coffee Mugs and Wallet-cum-Purses) for the Participating Students of National University Convocation-2027.",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-24",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_8204_pub_date_24122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-24T10:41:11Z"
+  },
   {
    "source": "shed",
    "title": "Japanese Grant Aid for Human Resource Development Scholarship (JDS) প্রাপ্তির লক্ষ্যে আবেদন করার অনুমতি প্রদান",
