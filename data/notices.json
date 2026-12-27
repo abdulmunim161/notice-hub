@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T14:41:11Z",
+ "updated": "2026-12-27T19:49:39Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T14:41:11Z",
+   "last_ok": "2026-12-27T19:49:39Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T14:41:11Z",
+   "last_ok": "2026-12-27T19:49:39Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-27T14:41:11Z",
+   "last_ok": "2026-12-27T19:49:39Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,24 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-27T14:41:11Z",
+   "last_ok": "2026-12-27T19:49:39Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "rajboard",
+   "title": "শিক্ষকগণের তথ্য হালনাগাদকরণ প্রসঙ্গে",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-27",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/শিক্ষকগণের-তথ্য-হালনাগাদকরণ-প্রসঙ্গে-i0hz6c-6b3124980d6bec1e4a870b1a",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/24ba9002-08b4-4473-b4e4-a4ff28885307.pdf"
+   ],
+   "first_seen": "2026-12-27T19:49:39Z"
+  },
   {
    "source": "shed",
    "title": "Md Sajjad Hossain (9156), Passport No: A22882847, Professor (Management), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Mohipur Hazi Mohshin Government College, Joypurhat has been granted Ex-Bangladesh leave",
