@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T00:51:52Z",
+ "updated": "2026-12-27T07:17:06Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T00:51:52Z",
+   "last_ok": "2026-12-27T07:17:06Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T00:51:52Z",
+   "last_ok": "2026-12-27T07:17:06Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-27T00:51:52Z",
+   "last_ok": "2026-12-27T07:17:06Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,48 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-27T00:51:52Z",
+   "last_ok": "2026-12-27T07:17:06Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান প্রসঙ্গে",
+   "issue": "১৭৫১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-27",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-প্রসঙ্গে-8jqynd-6b309b84f12c36c048641619",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/9b602665-f6b1-4a9d-8e43-73691291749f.pdf"
+   ],
+   "first_seen": "2026-12-27T07:17:06Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৫-২০২৬ শিক্ষাবর্ষের একাদশ শ্রেণির বাদপড়া শিক্ষার্থীদের রেজিস্ট্রেশন করার নিয়মাবলী",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-27",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৫-২০২৬-শিক্ষাবর্ষের-একাদশ-শ্রেণির-বাদপড়া-শিক্ষার্থীদের-রেজিস্ট্রেশন-করার-নিয়মাবলী-zxmjyn-6b30b3096de12ee89a4710f0",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/4c9bf86f-7b25-4d0c-a789-b1570f902482.pdf"
+   ],
+   "first_seen": "2026-12-27T07:17:06Z"
+  },
+  {
+   "source": "shed",
+   "title": "৪৬তম বিসিএস (সাধারণ শিক্ষা) ক্যাডারের প্রভাষক পদে পদায়ন",
+   "issue": "৪৫৩",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-26",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/৪৬তম-বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-প্রভাষক-পদে-পদায়ন-q8s64t-6b309afbc4e1c4d2f0d24ccc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f269004b-5f16-4dcc-9cfc-4e8943a75265.pdf"
+   ],
+   "first_seen": "2026-12-27T07:17:06Z"
+  },
   {
    "source": "dshe",
    "title": "আন্তর্জাতিক পাসপোর্ট",
