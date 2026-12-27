@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T07:17:06Z",
+ "updated": "2026-12-27T14:41:11Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T07:17:06Z",
+   "last_ok": "2026-12-27T14:41:11Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T07:17:06Z",
+   "last_ok": "2026-12-27T14:41:11Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-27T07:17:06Z",
+   "last_ok": "2026-12-27T14:41:11Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,60 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-27T07:17:06Z",
+   "last_ok": "2026-12-27T14:41:11Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "Md Sajjad Hossain (9156), Passport No: A22882847, Professor (Management), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Mohipur Hazi Mohshin Government College, Joypurhat has been granted Ex-Bangladesh leave",
+   "issue": "১৫৭৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-sajjad-hossain-9156-passport-no-a22882847-professor-management-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-mohipur-hazi-mohshin-government-college-joypurhat-has-been-granted-ex-bangladesh-leave-serd6l-6b30e9a099a5e3dc677c8389",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/cd635f92-44e2-4d06-af5c-6ffe84df0f24.pdf"
+   ],
+   "first_seen": "2026-12-27T14:41:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mahmuda Khatun (15737), Passport No: A22286887,Associate Professor (Accounting),Government Hazi Muhammad Mohsin College, Chattogram has been granted earned leave on half average pay (ExBangladesh leave)",
+   "issue": "১৫৮৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mahmuda-khatun-15737-passport-no-a22286887associate-professor-accountinggovernment-hazi-muhammad-mohsin-college-chattogram-has-been-granted-earned-leave-on-half-average-pay-exbangladesh-leave-yhn6a9-6b30e960abadcf28c8dc139c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/69861388-3ff4-484d-89df-322c99df0cde.pdf"
+   ],
+   "first_seen": "2026-12-27T14:41:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Md. Sadiqul Islam (8925), Passport No: E00211166,Professor (Economics), Carmichael College, Rangpur has been granted earned leave on half average pay (Ex-Bangladesh leave)",
+   "issue": "১৫৮২",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-sadiqul-islam-8925-passport-no-e00211166professor-economics-carmichael-college-rangpur-has-been-granted-earned-leave-on-half-average-pay-ex-bangladesh-leave-km4t2n-6b30e91ff12c36c048649b93",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/01edaafd-acd3-4871-a147-b3596fc9ed18.pdf"
+   ],
+   "first_seen": "2026-12-27T14:41:11Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mst. Alimon Nesa Akhter (15977), Associate Professor (Bangla),OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Rajshahi Government Mohila College, Rajshahi has been granted earned leave on half average pay (Ex-Bangladesh leave)",
+   "issue": "১৫৮৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mst-alimon-nesa-akhter-15977-associate-professor-banglaosd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-rajshahi-government-mohila-college-rajshahi-has-been-granted-earned-leave-on-half-average-pay-ex-bangladesh-leave-jj5evy-6b30e8dc1d92000e8abbbb9f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/c33602bb-89e3-4adb-8420-4421b8d89caa.pdf"
+   ],
+   "first_seen": "2026-12-27T14:41:11Z"
+  },
   {
    "source": "dshe",
    "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান প্রসঙ্গে",
