@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-27T23:56:57Z",
+ "updated": "2026-12-28T06:39:52Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T23:56:57Z",
+   "last_ok": "2026-12-28T06:39:52Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-27T23:56:57Z",
+   "last_ok": "2026-12-28T06:39:52Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-27T23:56:57Z",
+   "last_ok": "2026-12-28T06:39:52Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,216 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-27T23:56:57Z",
+   "last_ok": "2026-12-28T06:39:52Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "৪৮২",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-ok6vcu-6b31e34e6de12ee89a478273",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/8b7485c6-b666-4a26-8644-73a21062683b.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "৪৭৮",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-0z5f4y-6b31e307f12c36c04864bf1e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/77ee2e08-82a2-49f7-aa9b-deaba0ce42f9.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান",
+   "issue": "৪৭০",
+   "branch": "সরকারি কলেজ শাখা-৪",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-cyvzf1-6b31e2ba846fe7d9ea994e49",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e9a2e930-db49-473b-85a0-ff165e951707.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি",
+   "issue": "২৬০৬",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-kc3e7i-6b31ddf399a5e3dc677ca843",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/64a92004-3af1-45ba-99b9-c5ea8b1fc0e8.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আর্থিক ক্ষমতা প্রদান",
+   "issue": "২৫২৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আর্থিক-ক্ষমতা-প্রদান-4gq97r-6b31dda41d92000e8abbe16d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/133cfa78-786a-440f-94cd-d26d832e7eb9.jpeg"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "ছুটি বাতিলকরণ প্রসঙ্গে",
+   "issue": "১৭৬৫",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/ছুটি-বাতিলকরণ-প্রসঙ্গে-bd43hz-6b31dd296de12ee89a477b92",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/95ab44ff-a8ff-4281-83bc-67232e86c4e8.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অগ্রিম বর্ধিতবেতন মঞ্জুর প্রসঙ্গে",
+   "issue": "১৭৬৬",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অগ্রিম-বর্ধিতবেতন-মঞ্জুর-প্রসঙ্গে-9irg8u-6b31dcae1d92000e8abbde11",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/16670b3a-d0ec-4699-8acb-4e134972007d.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৭১১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-xemdw7-6b31d6280d6bec1e4a8713d3",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/3ebff4d2-b008-489c-82c6-626b848a8ee9.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৭২৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-60olpd-6b31d45a5105f411aca27d0d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/568a6861-f92e-4e48-a7a1-2b0f3e55de28.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অফিস আদেশ",
+   "issue": "২৪৭৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অফিস-আদেশ-j1pd9u-6b31d2b80d6bec1e4a8712b3",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1c27c223-25fb-4b4a-baf8-ff5af19bdea3.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "Mahmuda Khatun (15737), Passport No: A22286887,Associate Professor (Accounting),Government Hazi Muhammad Mohsin College, Chattogram has been granted earned leave on half average pay (ExBangladesh leave)",
+   "issue": "১৫৮৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/mahmuda-khatun-15737-passport-no-a22286887associate-professor-accountinggovernment-hazi-muhammad-mohsin-college-chattogram-has-been-granted-earned-leave-on-half-average-pay-exbangladesh-leave-sstxwq-6b31e807f12c36c04864c32d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/d1786ff6-fdc3-4584-9d2d-984357c198ce.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "খন্দকার মশিউর রহমান, (২৫১২৭১০৫০০৬), প্রভাষক (আরবি ও ইসলামী শিক্ষা), সরকারি খন্দকার মোশাররফ হোসেন কলেজ, কোটচাঁদপুর, ঝিনাইদহ এর পূর্বতন চাকরির ধারাবাহিকতার রক্ষা",
+   "issue": "৬৭৩",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/খন্দকার-মশিউর-রহমান-২৫১২৭১০৫০০৬-প্রভাষক-আরবি-ও-ইসলামী-শিক্ষা-সরকারি-খন্দকার-মোশাররফ-হোসেন-কলেজ-কোটচাঁদপুর-ঝিনাইদহ-এর-পূর্বতন-চাকরির-ধারাবাহিকতার-রক্ষা-gzwj5z-6b31e7c71d92000e8abbea7e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/04cd30bc-a3f0-4ae6-af6c-e6b61f7a2ef0.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "হাসনা হেনা (২৬১৪৫১২৫০০৩), প্রভাষক, দর্শন, সরকারি হোসেন শহীদ সোহরাওয়াদর্দী কলেজ, মাগুরা এর পূর্বতন চাকরির ধারাবাহিকতা রক্ষা",
+   "issue": "৬৭৪",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/হাসনা-হেনা-২৬১৪৫১২৫০০৩-প্রভাষক-দর্শন-সরকারি-হোসেন-শহীদ-সোহরাওয়াদর্দী-কলেজ-মাগুরা-এর-পূর্বতন-চাকরির-ধারাবাহিকতা-রক্ষা-cz96uy-6b31e76348a6d294c91f1cf0",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/d948d2b5-75d0-411c-ab59-7ff4ffbba0ee.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "Dr. Pulak Kumar Sarker (17723), Passport No: E00267511, Associate Professor (Bangla), OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Shaheed Buddhijibi Government College, Rajshahi Ex-Bangladesh leave",
+   "issue": "১৫৭৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/dr-pulak-kumar-sarker-17723-passport-no-e00267511-associate-professor-bangla-osd-at-the-directorate-of-secondary-and-higher-education-dshe-dhaka-insitu-shaheed-buddhijibi-government-college-rajshahi-ex-bangladesh-leave-kal3yc-6b31e2db6d28c67c7c1e34c8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/90d041ed-66ca-4e8f-b5c7-b9f14496c76e.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "Md. Golam Rabbani (13398), Passport No: E00211835, Associate Professor (Islamic History & Culture), OSD at the Directorate of Secondary and Higher Education, Dhaka; Attached: New Government Degree College, Rajshahi has been granted Ex-Bangladesh leave",
+   "issue": "১৫৭৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/md-golam-rabbani-13398-passport-no-e00211835-associate-professor-islamic-history-culture-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-attached-new-government-degree-college-rajshahi-has-been-granted-ex-bangladesh-leave-1r6ufm-6b31e170f12c36c04864bba6",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/a06fd1a3-2a51-4ef2-a494-7df453194906.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "Rebaka Sultana (17113), Associate Professor (Bangla),OSD at the Directorate of Secondary and Higher Education (DSHE), Dhaka; Insitu: Government Tolaram College, Narayanganj (Ex-Bangladesh leave)",
+   "issue": "১৫৮১",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/rebaka-sultana-17113-associate-professor-banglaosd-at-the-directorate-of-secondary-and-higher-education-dshe-dhaka-insitu-government-tolaram-college-narayanganj-ex-bangladesh-leave-kxue6w-6b31e0ff5105f411aca284e8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f93fb598-bea9-4ed8-bddc-567278646fa4.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "Akhtari Zaman (5143), Professor (Islamic History & Culture), OSD at the Directorate of Secondary and Higher Education, Dhaka; Insitu: Eden Mohila College, Dhaka has been granted earned leave on half average pay (Ex-Bangladesh leave)",
+   "issue": "১৫৮০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/akhtari-zaman-5143-professor-islamic-history-culture-osd-at-the-directorate-of-secondary-and-higher-education-dhaka-insitu-eden-mohila-college-dhaka-has-been-granted-earned-leave-on-half-average-pay-ex-bangladesh-leave-jxj36y-6b31de411d92000e8abbe415",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/28602cca-e6a4-4e3e-be28-812d5a610858.pdf"
+   ],
+   "first_seen": "2026-12-28T06:39:52Z"
+  },
   {
    "source": "rajboard",
    "title": "শিক্ষকগণের তথ্য হালনাগাদকরণ প্রসঙ্গে",
