@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-28T06:39:52Z",
+ "updated": "2026-12-28T17:51:46Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-28T06:39:52Z",
+   "last_ok": "2026-12-28T17:51:46Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-28T06:39:52Z",
+   "last_ok": "2026-12-28T17:51:46Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-28T06:39:52Z",
+   "last_ok": "2026-12-28T17:51:46Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,22 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-28T06:39:52Z",
+   "last_ok": "2026-12-28T17:51:46Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "nu",
+   "title": "বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী উপলক্ষে শ্রদ্ধা নিবেদন ও ফাতেহা পাঠে উপস্থিতি সংক্রান্ত অফিস আদেশ।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-28",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_8302_pub_date_28122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-28T17:51:46Z"
+  },
   {
    "source": "dshe",
    "title": "বহি:বাংলাদেশ ছুটি",
