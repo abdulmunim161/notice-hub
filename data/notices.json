@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T01:55:59Z",
+ "updated": "2026-12-29T09:39:19Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-29T01:55:59Z",
+   "last_ok": "2026-12-29T09:39:19Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-29T01:55:59Z",
+   "last_ok": "2026-12-29T09:39:19Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-29T01:55:59Z",
+   "last_ok": "2026-12-29T09:39:19Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,205 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-29T01:55:59Z",
+   "last_ok": "2026-12-29T09:39:19Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর",
+   "issue": "১৭২১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-khp86g-6b33760399a5e3dc677d8e93",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/9fc99263-12fe-4e1f-82ab-870d9dc3ff18.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর",
+   "issue": "১৭৩১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-es2vur-6b336d550d6bec1e4a87f93c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/4838bc93-db7b-4a1a-83c4-6bb8ab10b5a2.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৭২৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-4122mf-6b336cef00cdb9c8334458de",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/480af689-d7b2-4ad0-aef0-3d6371597e1a.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৭১১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-ddva7d-6b336c455dd6a90e4c60dfd1",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/03cd8252-ac46-411e-8925-62229760724a.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "ডিটেনশন মঞ্জুর",
+   "issue": "২৫৪০",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/ডিটেনশন-মঞ্জুর-kfrbtu-6b336b11f12c36c048659447",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b7a79f97-2e80-4252-bc47-c8311bb03b50.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "কনডেমনেশন মঞ্জুর",
+   "issue": "২৫৫২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/কনডেমনেশন-মঞ্জুর-u3ahpg-6b336ac099a5e3dc677d7d4f",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/a3c3dead-52a7-4a8e-b277-77e903529858.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর",
+   "issue": "১৭৩১",
+   "branch": "সরকারি কলেজ শাখা্-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-plbrcv-6b334baf11e9304ed402bff8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/2b89511a-036f-42ee-825e-d9bf257d84b5.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীণ ছুটি",
+   "issue": "১৭৩২",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীণ-ছুটি-fhac1n-6b334adcf12c36c048654a19",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5093c617-6514-419c-8625-53620796d6c9.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অফিস আদেশ",
+   "issue": "২৬৩৬",
+   "branch": "সরকারি কলেজ-2",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অফিস-আদেশ-t3bdp5-6b334715cf0a32488d04b22c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bfa5c88f-24f9-41cd-925a-d136facb5fb3.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অফিস আদেশ",
+   "issue": "১৭৪৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অফিস-আদেশ-jsoevj-6b3345e2846fe7d9ea99d79d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/9103ba73-d87e-465e-b8ad-7dfa2eb9c675.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/bd475163-b18f-438f-b921-a38a934c2111.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. সাধারণ শিক্ষা ক্যাডার কর্মকর্তার বদলি পদায়ন আদেশ",
+   "issue": "৫০৯",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-28",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তার-বদলি-পদায়ন-আদেশ-njojdu-6b33732b6d28c67c7c1f23fc",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/6924ffba-3bd1-4a17-95df-938dc53ecb55.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব মো: রবিউল ইসলাম (২৪৬৭২), সহকারী অধ্যাপক (পদার্থবিজ্ঞান), সরকারি ব্রজলাল কলেজ, খুলনা ক গবেষণা কোর্সে ভর্তির অনুমতি প্রদান",
+   "issue": "১৫৮৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-মো-রবিউল-ইসলাম-২৪৬৭২-সহকারী-অধ্যাপক-পদার্থবিজ্ঞান-সরকারি-ব্রজলাল-কলেজ-খুলনা-ক-গবেষণা-কোর্সে-ভর্তির-অনুমতি-প্রদান-otblea-6b3371756de12ee89a485c57",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/e9fbac86-e0ee-46f3-866e-461630c744c9.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব মো: আমিনুল ইসলাম (১৬৭০০), সহযোগী অধ্যাপক (ইসলামের ইতিহাস ও সংস্কৃতি), বিশেষ ভারপ্রাপ্ত কর্মকর্তা,কে গবেষণা কোর্সে ভর্তির অনুমতি প্রদান",
+   "issue": "১৫৮৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-মো-আমিনুল-ইসলাম-১৬৭০০-সহযোগী-অধ্যাপক-ইসলামের-ইতিহাস-ও-সংস্কৃতি-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তাকে-গবেষণা-কোর্সে-ভর্তির-অনুমতি-প্রদান-lzh33c-6b33711b00cdb9c833445e1d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/f3267ec9-dbc5-4c0c-8341-e0cb96188cf3.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব জান্নাতুল ফেরদৌস (২৩৬৫৩), সহকারী অধ্যাপক (মার্কেটিং), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা এর প্রেষণ মঞ্জুর",
+   "issue": "১৫৮৬",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-জান্নাতুল-ফেরদৌস-২৩৬৫৩-সহকারী-অধ্যাপক-মার্কেটিং-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-এর-প্রেষণ-মঞ্জুর-qruslf-6b3370aaed7ab5cf144d7577",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/81c0040c-1258-4a0d-bc7c-303b64bd523d.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব সোমা ঘোষ (১৬৫৩৮), সহযোগী অধ্যাপক (বাংলা), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা; ইনসিটু: সরকারি পাইওনিয়ার মহিলা কলেজ, খুলনা এর অভোগকৃত বহি:বাংলাদেশ ছুটি বাতিল",
+   "issue": "১৫৮৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-28",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-সোমা-ঘোষ-১৬৫৩৮-সহযোগী-অধ্যাপক-বাংলা-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-ইনসিটু-সরকারি-পাইওনিয়ার-মহিলা-কলেজ-খুলনা-এর-অভোগকৃত-বহিবাংলাদেশ-ছুটি-বাতিল-s9hodd-6b33703a129589d49a7b932e",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/66df73d2-d1da-4644-bcb5-58a09f3f692b.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
+  {
+   "source": "shed",
+   "title": "প্রফেসর ড. মুহম্মদ আলাউদ্দীন খান (আইডি নং-০০০০৯৪৭২), প্রাকাতন বিশেষ ভারপ্রাপ্ত কর্মকর্তা (অধ্যাপক-পদার্থবিজ্ঞান), মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ডঅকা-এর পেনশন ও আনুতোষিক মঞ্জুরি",
+   "issue": "৬৭৬",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-28",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/প্রফেসর-ড-মুহম্মদ-আলাউদ্দীন-খান-আইডি-নং-০০০০৯৪৭২-প্রাকাতন-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-অধ্যাপক-পদার্থবিজ্ঞান-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ডঅকা-এর-পেনশন-ও-আনুতোষিক-মঞ্জুরি-tyeqf6-6b335d5ac3a7e0781acd65d8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/fda08f42-c03a-4060-8525-8c387e094810.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
+  },
   {
    "source": "nu",
    "title": "বেগম খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী উপলক্ষে শ্রদ্ধা নিবেদন ও ফাতেহা পাঠে উপস্থিতি সংক্রান্ত অফিস আদেশ।",
@@ -164,6 +357,18 @@
     "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/1c27c223-25fb-4b4a-baf8-ff5af19bdea3.pdf"
    ],
    "first_seen": "2026-12-28T06:39:52Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব সোহেল হাসান গালিব (১৫১৪১)-এর অভোগকৃত বহিঃবাংলাদেশ ছুটি বাতিল সংক্রান্ত",
+   "issue": "১৫৮৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-27",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-সোহেল-হাসান-গালিব-১৫১৪১-এর-অভোগকৃত-বহিঃবাংলাদেশ-ছুটি-বাতিল-সংক্রান্ত-ad8tot-6b336f94129589d49a7b9152",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/00feac62-5e12-4408-b811-684ab3de8324.pdf"
+   ],
+   "first_seen": "2026-12-29T09:39:19Z"
   },
   {
    "source": "shed",
