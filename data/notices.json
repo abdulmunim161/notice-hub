@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T09:39:19Z",
+ "updated": "2026-12-29T18:03:35Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-29T09:39:19Z",
+   "last_ok": "2026-12-29T18:03:35Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-29T09:39:19Z",
+   "last_ok": "2026-12-29T18:03:35Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-29T09:39:19Z",
+   "last_ok": "2026-12-29T18:03:35Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,94 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-29T09:39:19Z",
+   "last_ok": "2026-12-29T18:03:35Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে",
+   "issue": "২৬৩৭",
+   "branch": "সরকারি কলেজ শাখা-২",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিবাংলাদেশ-ছুটি-মঞ্জুর-প্রসঙ্গে-lig28r-6b33a0bc0d6bec1e4a884232",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/74698c42-f78c-48b9-b872-b453cd86dad3.pdf"
+   ],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জািতিক পাসপোর্ট",
+   "issue": "১৬২১, ১৭১৮, ১৭১৬, ১৭২৫,১৭৪৩,",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জািতিক-পাসপোর্ট-kaehmk-6b339d0399a5e3dc677dd7c8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7a902da1-4818-41c0-8014-d66bbe5972d8.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/57bfee86-4aae-4b25-9ce3-9932e98b0123.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7d127f6b-7ed2-400c-b9d9-5bb4517bb8e6.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0026cbb2-6ef5-4d25-aa3d-45c7c57c08b6.pdf",
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6530b95b-05ce-4a2b-a838-2f4a11a1f0df.pdf"
+   ],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৭৪৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-wi9u01-6b339af760b142750eb64e63",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/b47432ad-3785-45eb-beed-f7279051506c.pdf"
+   ],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অফিস আদেশ",
+   "issue": "২৬৩৯",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-29",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অফিস-আদেশ-1diy2b-6b339860abadcf28c8dd70b9",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/0d5f8d9e-3d17-44cf-814a-58e1ba52fcbf.pdf"
+   ],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের মাস্টার্স শেষ পর্ব পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-29",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_1128_pub_date_29122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ২য় বর্ষ পরীক্ষার রসায়ন বিষয়ের ব্যবহারিক পরীক্ষার কেন্দ্র তালিকা (কোর্স কোড: ২২২৮০৬)।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-29",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_chemistry_pub_date_29122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ২য় বর্ষ পরীক্ষার ভূগোল ও পরিবেশ বিষয়ের ব্যবহারিক পরীক্ষার কেন্দ্র তালিকা (কোর্স কোড: ২২৩২০৬)।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-29",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_gands_pub_date_29122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-29T18:03:35Z"
+  },
   {
    "source": "dshe",
    "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর",
