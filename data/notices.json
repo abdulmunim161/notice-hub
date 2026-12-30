@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-29T23:41:01Z",
+ "updated": "2026-12-30T06:32:47Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-29T23:41:01Z",
+   "last_ok": "2026-12-30T06:32:47Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-29T23:41:01Z",
+   "last_ok": "2026-12-30T06:32:47Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-29T23:41:01Z",
+   "last_ok": "2026-12-30T06:32:47Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,156 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-29T23:41:01Z",
+   "last_ok": "2026-12-30T06:32:47Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর",
+   "issue": "১৬৬৫",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-30",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-4llu9t-6b3488b299a5e3dc677e0ca1",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/f7ad10fe-46e7-428e-9c97-142c97273e26.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "dshe",
+   "title": "বিসিএস (সাধারণ শিক্ষা) ক্যাডারে কর্মরত কর্মকর্তাদের পিডিএস প্রতিষ্ঠানভিত্তিক শূণ্যপদের তথ্য হালনাগাদকরণ প্রসঙ্গে।",
+   "issue": "২৫৫৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-30",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারে-কর্মরত-কর্মকর্তাদের-পিডিএস-প্রতিষ্ঠানভিত্তিক-শূণ্যপদের-তথ্য-হালনাগাদকরণ-প্রসঙ্গে-tljco7-6b347eea129589d49a7befd4",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/3028fa40-c514-40b8-b78a-7a420d1046da.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিআরএরল গমনের সুবিধার্থে সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৫১০",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিআরএরল-গমনের-সুবিধার্থে-সিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-d5zikh-6b349e2b129589d49a7c27da",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/8e383b57-5f9b-491d-9264-de12ebb361a4.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "পিআরএরল গমনের সুবিধার্থে সি.এস. (সাধারণ শিক্ষা) ক্যাডার কর্মকর্তাদের বদলি/পদায়নের আদেশ",
+   "issue": "৫১১",
+   "branch": "সরকারি কলেজ-২",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/পিআরএরল-গমনের-সুবিধার্থে-সিএস-সাধারণ-শিক্ষা-ক্যাডার-কর্মকর্তাদের-বদলিপদায়নের-আদেশ-n0puf7-6b349df948a6d294c920806c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/110d4670-8f42-4269-8829-f1cc6a4dd997.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব টুটুল কুমার নাগ (১৬৯২১), অধ্যাপক (ইংরেজি), বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা, এর অভোগকৃত বহি:বাংলাদেশ ছুটি বাতিল",
+   "issue": "১৫৯৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-টুটুল-কুমার-নাগ-১৬৯২১-অধ্যাপক-ইংরেজি-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-এর-অভোগকৃত-বহিবাংলাদেশ-ছুটি-বাতিল-ocfs64-6b349c9f0d6bec1e4a889ad7",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/5bb96d7e-ec00-48f4-ab0b-f9e65416ad1d.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "মরহুম ড. আহাম্মদ কাদের জামান (আইডি নম্বর-০১৭৮৪৬), সহযোগী অধ্যাপক, অর্থনীতি, বিশেষ ভারপ্রাপ্ত কর্মকর্তা, মাধ্যমিক ও উচ্চ শিক্ষা অধিদপ্তর, ঢাকা (ইনসিটু: কুমিল্লা ভিক্টোরিয়া সরকারি কলেজ, কুমিল্লা)-এর আয়ন-ব্যয়ন কর্মকর্তা (ডিডিও) নিয়োগ সংক্রান্ত",
+   "issue": "৬৭৮",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/মরহুম-ড-আহাম্মদ-কাদের-জামান-আইডি-নম্বর-০১৭৮৪৬-সহযোগী-অধ্যাপক-অর্থনীতি-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-মাধ্যমিক-ও-উচ্চ-শিক্ষা-অধিদপ্তর-ঢাকা-ইনসিটু-কুমিল্লা-ভিক্টোরিয়া-সরকারি-কলেজ-কুমিল্লা-এর-আয়ন-ব্যয়ন-কর্মকর্তা-ডিডিও-নিয়োগ-সংক্রান্ত-kdfcz9-6b349c0b91b401e2e2dd73dd",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/bd5077d4-4422-46fb-bb30-1dc681e5c8ff.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "Professor A K M Elius (104), Passport No: OC8268426, Dhaka Collge, Dhakahas been granted ExBangladesh leave",
+   "issue": "১৫৯৭",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/professor-a-k-m-elius-104-passport-no-oc8268426-dhaka-collge-dhakahas-been-granted-exbangladesh-leave-ahcc3u-6b3499d848a6d294c920765c",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/03459fbf-dfa2-4e9d-b4ea-286653cb0147.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "মরহুম মো: আব্দুল্লাহ হাবিব, প্রাক্তন অধ্যক্ষ, অধ্যাপক-ইংরেজি, বেলফুলিয়া সরকারি কলেজ, রূপসা, খুলনা-এর আয়ন-ব্যয়ন কর্মকর্তা (ডিডিও) নিয়োগ সংক্রান্ত",
+   "issue": "৬৭৭",
+   "branch": "সরকারি কলেজ-৩",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/মরহুম-মো-আব্দুল্লাহ-হাবিব-প্রাক্তন-অধ্যক্ষ-অধ্যাপক-ইংরেজি-বেলফুলিয়া-সরকারি-কলেজ-রূপসা-খুলনা-এর-আয়ন-ব্যয়ন-কর্মকর্তা-ডিডিও-নিয়োগ-সংক্রান্ত-gyi7ny-6b34991748a6d294c9207588",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/24d97ee0-c640-4607-8734-ed33a8222459.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "অন্যত্র চাকরির আবেদন করার অনুমতি প্রদান সংক্রান্ত",
+   "issue": "১৫৯৬",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/অন্যত্র-চাকরির-আবেদন-করার-অনুমতি-প্রদান-সংক্রান্ত-tkv9rs-6b34989493f44dc8c80a8713",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/c2c0e7b3-7d77-484f-bac3-287fb64a350e.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "অন্যত্র চাকরির আবেদন করার অনুমতি প্রদান সংক্রান্ত",
+   "issue": "১৫৯৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/অন্যত্র-চাকরির-আবেদন-করার-অনুমতি-প্রদান-সংক্রান্ত-bt6clc-6b349794f12c36c048661db2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/139bb9dc-6d10-494e-aef4-a377737ec9a6.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "অন্যত্র চাকরির আবেদন করার অনুমতি প্রদান সংক্রান্ত।",
+   "issue": "১৫৯৫",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/অন্যত্র-চাকরির-আবেদন-করার-অনুমতি-প্রদান-সংক্রান্ত-vldipk-6b349715a3811bf3615039ea",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/53debf74-b1d5-455a-9cda-b3a3163a2c52.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
+  {
+   "source": "shed",
+   "title": "অন্যত্র চাকরির আবেদন করার অনুমতি প্রদান সংক্রান্ত",
+   "issue": "১৫৯০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-29",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/অন্যত্র-চাকরির-আবেদন-করার-অনুমতি-প্রদান-সংক্রান্ত-8nw8o0-6b3495f8ed7ab5cf144dfd27",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/8e6ec783-8704-4111-8ec3-74a71d9ca895.pdf"
+   ],
+   "first_seen": "2026-12-30T06:32:47Z"
+  },
   {
    "source": "dshe",
    "title": "বহি:বাংলাদেশ ছুটি মঞ্জুর প্রসঙ্গে",
