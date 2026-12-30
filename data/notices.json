@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T06:32:47Z",
+ "updated": "2026-12-30T15:13:44Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-30T06:32:47Z",
+   "last_ok": "2026-12-30T15:13:44Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-30T06:32:47Z",
+   "last_ok": "2026-12-30T15:13:44Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-30T06:32:47Z",
+   "last_ok": "2026-12-30T15:13:44Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,114 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-30T06:32:47Z",
+   "last_ok": "2026-12-30T15:13:44Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "shed",
+   "title": "অন্যত্র চাকরির আবেদন করার অনুমতি প্রদান সংক্রান্ত",
+   "issue": "১৫৯৮",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-30",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/অন্যত্র-চাকরির-আবেদন-করার-অনুমতি-প্রদান-সংক্রান্ত-yrzn44-6b34e1615dd6a90e4c6202b0",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/2ddfafd0-d13d-4a55-82fb-969f1a9fadc9.pdf"
+   ],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তা-কে বদলি/পদায়ন করা হলো।",
+   "issue": "৪৫৮",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-30",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-নিম্নবর্ণিত-কর্মকর্তা-কে-বদলিপদায়ন-করা-হলো-a529vp-6b34a83b91b401e2e2dd9232",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/3446c7ca-aa49-4cfe-9e88-3abe98e9b34f.pdf"
+   ],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "shed",
+   "title": "বি.সি.এস. (সাধারণ শিক্ষা) ক্যাডারের নিম্নবর্ণিত কর্মকর্তা-কে সহকারি অধ্যাপক পদে পদোন্নতি প্রদানক্রমে বদলি/পদায়ন করা হলো।",
+   "issue": "৪৫৭",
+   "branch": "সরকারি কলেজ-১",
+   "date": "2026-12-30",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/বিসিএস-সাধারণ-শিক্ষা-ক্যাডারের-নিম্নবর্ণিত-কর্মকর্তা-কে-সহকারি-অধ্যাপক-পদে-পদোন্নতি-প্রদানক্রমে-বদলিপদায়ন-করা-হলো-1w8mzs-6b34a7cb93f44dc8c80aa812",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/655f5f79-d9b5-42ee-8b42-066d93d48dc6.pdf"
+   ],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "dshe",
+   "title": "সরকারি এম এম কলেজ, যশোর এর শিক্ষকদের অতিরিক্ত দায়িত্ব পালন",
+   "issue": "২৫৫৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-30",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/সরকারি-এম-এম-কলেজ-যশোর-এর-শিক্ষকদের-অতিরিক্ত-দায়িত্ব-পালন-nnuxms-6b34e4a693f44dc8c80b0582",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/06914e97-7116-46d1-a586-b08ded9c6d6b.pdf"
+   ],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৬-২০২৭ শিক্ষাবর্ষের একাদশ শ্রেণির শিক্ষার্থীদের অনলাইন ইটিসি-বিটিসি-বিষয়-বিভাগ পরিবর্তন এবং ভর্তি বাতিল কার্যক্রম স্থাগিত প্রসঙ্গে।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-30",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৬-২০২৭-শিক্ষাবর্ষের-একাদশ-শ্রেণির-শিক্ষার্থীদের-অনলাইন-ইটিসি-বিটিসি-বিষয়-বিভাগ-পরিবর্তন-এবং-ভর্তি-বাতিল-কার্যক্রম-স্থাগিত-প্রসঙ্গে-x2jin9-6b350a110d6bec1e4a893a63",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/f90a9652-5515-4a5c-8da1-569933553b1f.pdf"
+   ],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি (সাপ্লিমেন্টারি) ২০২৬ পরীক্ষার ফলাফল একযোগে প্রকাশ প্রসঙ্গে-সংশোধিত",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-30",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-সাপ্লিমেন্টারি-২০২৬-পরীক্ষার-ফলাফল-একযোগে-প্রকাশ-প্রসঙ্গে-সংশোধিত-vkm87i-6b3507f6cf0a32488d062fa2",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/24d4fee5-5401-42c1-bd78-20414ebd467a.pdf"
+   ],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ২য় বর্ষ পরীক্ষার প্রাণিবিদ্যা বিষয়ের ব্যবহারিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-30",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_00000_zoology_pub_date_30122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ২য় বর্ষ পরীক্ষার মৃত্তিকা বিজ্ঞান বিষয়ের ব্যবহারিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-30",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_00000_soil_pub_date_30122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৫ সালের অনার্স ২য় বর্ষ পরীক্ষার পরিসংখ্যান, পরিবেশ বিজ্ঞান, ব্যাচেলর অব স্পোর্টস স্টাডিজ (ক্রিকেট), গার্হস্থ্য অর্থনীতি, সংগীত, মনোবিজ্ঞান, গণিত, পদার্থবিজ্ঞান এবং প্রাণরসায়ন ও অণুপ্রাণবিজ্ঞান বিষয়ের ব্যবহারিক পরীক্ষার কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-30",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_00000_mixed_pub_date_30122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-30T15:13:44Z"
+  },
   {
    "source": "dshe",
    "title": "মাতৃত্বকালীন ছুটি মঞ্জুর",
