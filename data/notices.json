@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T10:58:38Z",
+ "updated": "2026-12-31T18:47:23Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-31T10:58:38Z",
+   "last_ok": "2026-12-31T18:47:23Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-31T10:58:38Z",
+   "last_ok": "2026-12-31T18:47:23Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-31T10:58:38Z",
+   "last_ok": "2026-12-31T18:47:23Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,46 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-31T10:58:38Z",
+   "last_ok": "2026-12-31T18:47:23Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৬৪৭)",
+   "issue": "২৬৪৭",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৬৪৭-m5oa7t-6b36361b5105f411aca523ba",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/fc219590-c579-4a3f-90b1-362bf71e95eb.pdf"
+   ],
+   "first_seen": "2026-12-31T18:47:23Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "এইচএসসি (সাপ্লিমেন্টারি) ২০২৬ পরীক্ষার প্রাতিষ্ঠানিক ফলাফল",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-31",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/এইচএসসি-সাপ্লিমেন্টারি-২০২৬-পরীক্ষার-প্রাতিষ্ঠানিক-ফলাফল-3g2xnw-6b3642e8cf0a32488d07060f",
+   "files": [],
+   "first_seen": "2026-12-31T18:47:23Z"
+  },
+  {
+   "source": "rajboard",
+   "title": "২০২৭ সালের এইচএসসি পরীক্ষার নিবন্ধন PROBLEM তালিকা সংক্রান্ত বিজ্ঞপ্তি",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-31",
+   "url": "https://rajshahieducationboard.gov.bd/pages/notices/২০২৭-সালের-এইচএসসি-পরীক্ষার-নিবন্ধন-problem-তালিকা-সংক্রান্ত-বিজ্ঞপ্তি-v0mdju-6b3639755dd6a90e4c62ceff",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-rajshahieducationboard/2026/11/65946c17-a13e-4f25-85a7-9a2e57e2fc8d.pdf"
+   ],
+   "first_seen": "2026-12-31T18:47:23Z"
+  },
   {
    "source": "dshe",
    "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৬৪৫)",
@@ -164,6 +198,18 @@
    "url": "https://www.nu.ac.bd/uploads/notices/notice_1128_pub_date_31122026.pdf",
    "files": [],
    "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব মো: গোলাম জাকারিয়া (২৬১৪৫২০০০১৫), প্রভাষক (তথ্য ও যোগাযোগ প্রযুক্তি), মেহেরপুর সরকারি মহিলা কলেজ, মেহেরপুর কে বিনা বেতনে অসাধারণ ছুটি মঞ্জুর",
+   "issue": "১৬০০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-30",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-মো-গোলাম-জাকারিয়া-২৬১৪৫২০০০১৫-প্রভাষক-তথ্য-ও-যোগাযোগ-প্রযুক্তি-মেহেরপুর-সরকারি-মহিলা-কলেজ-মেহেরপুর-কে-বিনা-বেতনে-অসাধারণ-ছুটি-মঞ্জুর-tab6k1-6b3635cd00cdb9c8334654b1",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/62216fd0-5147-4690-b825-c32dd25a6f02.pdf"
+   ],
+   "first_seen": "2026-12-31T18:47:23Z"
   },
   {
    "source": "shed",
