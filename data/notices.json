@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-31T02:44:12Z",
+ "updated": "2026-12-31T10:58:38Z",
  "sources": {
   "shed": {
    "name": "Secondary & Higher Education Division (SHED)",
    "page": "https://shed.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-31T02:44:12Z",
+   "last_ok": "2026-12-31T10:58:38Z",
    "error": "",
    "rows": 10
   },
@@ -13,7 +13,7 @@
    "name": "DSHE (Directorate)",
    "page": "https://dshe.gov.bd/pages/moedu-office-orders?filters=%7B%22category%22%3A%20%22691995ee933eb65569ddc1bf%22%7D",
    "ok": true,
-   "last_ok": "2026-12-31T02:44:12Z",
+   "last_ok": "2026-12-31T10:58:38Z",
    "error": "",
    "rows": 10
   },
@@ -21,7 +21,7 @@
    "name": "Rajshahi Education Board",
    "page": "https://rajshahieducationboard.gov.bd/pages/notices",
    "ok": true,
-   "last_ok": "2026-12-31T02:44:12Z",
+   "last_ok": "2026-12-31T10:58:38Z",
    "error": "",
    "rows": 10
   },
@@ -29,12 +29,154 @@
    "name": "National University (NU)",
    "page": "https://www.nu.ac.bd/recent-news-notice.php",
    "ok": true,
-   "last_ok": "2026-12-31T02:44:12Z",
+   "last_ok": "2026-12-31T10:58:38Z",
    "error": "",
    "rows": 30
   }
  },
  "notices": [
+  {
+   "source": "dshe",
+   "title": "বহিঃবাংলাদেশ ছুটি মঞ্জুর (২৬৪৫)",
+   "issue": "২৬৪৫",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/বহিঃবাংলাদেশ-ছুটি-মঞ্জুর-২৬৪৫-f00u7t-6b36337500cdb9c833465373",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/5416682b-9ec5-450f-a2e2-cc8e15012c2f.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "মাতৃত্বকালীন ছুটি মঞ্জুর (২৬৪৬)",
+   "issue": "২৬৪৬",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/মাতৃত্বকালীন-ছুটি-মঞ্জুর-২৬৪৬-fwnzk9-6b3632db846fe7d9ea9c26dd",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/dd29f3f5-a91e-4090-a1fe-ad34cdf12e8a.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি (NOC) প্রদান (২৬৪০,২৬৪৩,২৬৪৪)",
+   "issue": "২৬৪০,২৬৪৩,২৬৪৪",
+   "branch": "সরকারি কলেজ ২",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-noc-প্রদান-২৬৪০২৬৪৩২৬৪৪-jd9fq9-6b3632661d92000e8abe5c89",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/d8660b1f-a0a8-42cf-a253-5d3202cbdae8.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৩৬৪",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-w6ieri-6b361e04129589d49a7d45c1",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/34329425-0b74-476e-84cd-e9654725002f.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৫৮০",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-te7bv0-6b361cb7f12c36c048675785",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/eabace61-0a0b-49f1-b20a-d178dc607bf6.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "অফিস আদেশ",
+   "issue": "১৫৫৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/অফিস-আদেশ-vhnz7g-6b361bb660b142750eb7ce2d",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/7dd3e181-285f-4f24-8646-99bb974c76ce.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "আন্তর্জাতিক পাসপোর্ট",
+   "issue": "১৬৩",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/আন্তর্জাতিক-পাসপোর্ট-nk3yzf-6b361a6ccf0a32488d06e161",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e07ffcae-c9b0-467d-b105-7ac371cb9909.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "৫০১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-29k8fh-6b35f4facf0a32488d0696df",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/e696af0b-5de8-43cd-8875-5f93b9c757c4.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৭৭৮",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-msx8p6-6b35e69893f44dc8c80b4c12",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/6bb7c4eb-db54-4b0c-8f82-b85d2aaa16c8.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "dshe",
+   "title": "পাসপোর্ট করার জন্য বিভাগীয় অনাপত্তি প্রদান",
+   "issue": "১৫৮১",
+   "branch": "সরকারি কলেজ শাখা-১",
+   "date": "2026-12-31",
+   "url": "https://dshe.gov.bd/pages/moedu-office-orders/পাসপোর্ট-করার-জন্য-বিভাগীয়-অনাপত্তি-প্রদান-wkyr98-6b35cce200cdb9c83345a8b8",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dshe/2026/11/137807f5-d6c4-4a52-9c60-a65695134436.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "nu",
+   "title": "২০২৪ সালের মাস্টার্স শেষ পর্ব পরীক্ষার সংশোধিত কেন্দ্র তালিকা।",
+   "issue": "",
+   "branch": "",
+   "date": "2026-12-31",
+   "url": "https://www.nu.ac.bd/uploads/notices/notice_1128_pub_date_31122026.pdf",
+   "files": [],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
+  {
+   "source": "shed",
+   "title": "জনাব মোহাম্মদ মোজাম্মেল হক (১৪৯৩৮), সহযোগী অধ্যাপক (পদার্থবিজ্ঞান), বিশেষ ভারপ্রাপ্ত কর্মকর্তা এর গবেষণা কোর্সের শিরোনাম পরিবর্তন",
+   "issue": "১১৯৯",
+   "branch": "সরকারি কলেজ-৪",
+   "date": "2026-12-30",
+   "url": "https://shed.gov.bd/pages/moedu-office-orders/জনাব-মোহাম্মদ-মোজাম্মেল-হক-১৪৯৩৮-সহযোগী-অধ্যাপক-পদার্থবিজ্ঞান-বিশেষ-ভারপ্রাপ্ত-কর্মকর্তা-এর-গবেষণা-কোর্সের-শিরোনাম-পরিবর্তন-aujkrp-6b3634f3f12c36c0486778eb",
+   "files": [
+    "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-shed/2026/11/eb558700-ba25-4d41-a735-1b1aac1f908b.pdf"
+   ],
+   "first_seen": "2026-12-31T10:58:38Z"
+  },
   {
    "source": "shed",
    "title": "অন্যত্র চাকরির আবেদন করার অনুমতি প্রদান সংক্রান্ত",
